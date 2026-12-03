@@ -2,7 +2,7 @@
 
 本工程用于浏览、核对和维护水解工段的三维布置，包含建筑、桥架、设备和总装。各专业模型可以独立查看，总装工程按统一坐标和标高组合各专业模型，用于核对设备位置、安装朝向、基础关系及空间干涉。
 
-**工程入口**　[工程总览](%E6%B0%B4%E8%A7%A3%E5%B7%A5%E6%AE%B5%E4%B8%89%E7%BB%B4%E5%B7%A5%E7%A8%8B/index.html) · [建筑模型](%E6%B0%B4%E8%A7%A3%E5%B7%A5%E6%AE%B5%E4%B8%89%E7%BB%B4%E5%B7%A5%E7%A8%8B/%E5%BB%BA%E7%AD%91%E6%A8%A1%E5%9E%8B/index.html) · [桥架模型](%E6%B0%B4%E8%A7%A3%E5%B7%A5%E6%AE%B5%E4%B8%89%E7%BB%B4%E5%B7%A5%E7%A8%8B/%E6%A1%A5%E6%9E%B6%E6%A8%A1%E5%9E%8B/index.html) · [设备模型](%E6%B0%B4%E8%A7%A3%E5%B7%A5%E6%AE%B5%E4%B8%89%E7%BB%B4%E5%B7%A5%E7%A8%8B/%E8%AE%BE%E5%A4%87%E6%A8%A1%E5%9E%8B/index.html) · [总装工程](%E6%B0%B4%E8%A7%A3%E5%B7%A5%E6%AE%B5%E4%B8%89%E7%BB%B4%E5%B7%A5%E7%A8%8B/%E6%80%BB%E8%A3%85%E5%B7%A5%E7%A8%8B/index.html) · [正式版本下载](https://github.com/baetlack/Codex_3D_Model/releases)
+**工程入口**　[工程总览](%E6%B0%B4%E8%A7%A3%E5%B7%A5%E6%AE%B5%E4%B8%89%E7%BB%B4%E5%B7%A5%E7%A8%8B/index.html) · [建筑模型](%E6%B0%B4%E8%A7%A3%E5%B7%A5%E6%AE%B5%E4%B8%89%E7%BB%B4%E5%B7%A5%E7%A8%8B/%E5%BB%BA%E7%AD%91%E6%A8%A1%E5%9E%8B/index.html) · [桥架模型](%E6%B0%B4%E8%A7%A3%E5%B7%A5%E6%AE%B5%E4%B8%89%E7%BB%B4%E5%B7%A5%E7%A8%8B/%E6%A1%A5%E6%9E%B6%E6%A8%A1%E5%9E%8B/index.html) · [设备模型](%E6%B0%B4%E8%A7%A3%E5%B7%A5%E6%AE%B5%E4%B8%89%E7%BB%B4%E5%B7%A5%E7%A8%8B/%E8%AE%BE%E5%A4%87%E6%A8%A1%E5%9E%8B/index.html) · [总装工程](%E6%B0%B4%E8%A7%A3%E5%B7%A5%E6%AE%B5%E4%B8%89%E7%BB%B4%E5%B7%A5%E7%A8%8B/%E6%80%BB%E8%A3%85%E5%B7%A5%E7%A8%8B/index.html) · [正式版本下载](https://github.com/baetlack/Hydrolysis-3D-Model/releases)
 
 ## 子工程与功能
 
@@ -52,7 +52,7 @@
 | **2026-11-23 至 11-25** | 依据厂家总图重做 D41B02 槽体、盖面及搅拌安装结构。修订尾气洗涤塔和烟囱钢塔架的柱脚、锚栓及方位。随后根据厂房结构施工图补充部分设备的安装定位，未确认的装配关系保留暂装说明。 |
 | **2026-11 下旬** | 建立泵样模对照，反复调整卧式泵的泵壳、斜管、法兰、脚撑和底座，以及立式泵的分层壳体和两侧接管。选定模板后同步到设备库与总装。 |
 | **2026-12 上旬** | 整理四个子工程的目录、查看入口及资料索引，区分现行模型、冻结版本和历史参考。完善总装的安装方案维护、修改记录与回溯。 |
-| **2026-12-03** | 将完整工程同步到 GitHub 主线，统一正式发布为 [0.8 初版纪念档](https://github.com/baetlack/Codex_3D_Model/releases/tag/v0.8)、[1.0 冻结模型离线版](https://github.com/baetlack/Codex_3D_Model/releases/tag/release-1.0)、[2.0 现行模型离线版](https://github.com/baetlack/Codex_3D_Model/releases/tag/v2.0)。阶段性修改可从 [主线提交历史](https://github.com/baetlack/Codex_3D_Model/commits/main/) 继续追溯。 |
+| **2026-12-03** | 将完整工程同步到 GitHub 主线，统一正式发布为 [0.8 初版纪念档](https://github.com/baetlack/Hydrolysis-3D-Model/releases/tag/v0.8)、[1.0 冻结模型离线版](https://github.com/baetlack/Hydrolysis-3D-Model/releases/tag/release-1.0)、[2.0 现行模型离线版](https://github.com/baetlack/Hydrolysis-3D-Model/releases/tag/v2.0)。阶段性修改可从 [主线提交历史](https://github.com/baetlack/Hydrolysis-3D-Model/commits/main/) 继续追溯。 |
 
 历史日志随工程更新持续补充，保留历次主要改动，便于回顾和追溯。
 

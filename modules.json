@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "repository": "baetlack/Codex_3D_Model",
+  "repository": "baetlack/Hydrolysis-3D-Model",
   "purpose": "现行工程的模块入口和打包范围",
   "modules": {
     "bridge": {
