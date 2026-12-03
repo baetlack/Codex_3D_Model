@@ -12,8 +12,7 @@
         "水解工段三维工程/桥架模型"
       ],
       "exclude": [],
-      "description": "三层桥架与连接件库，含 1.0 和 2.0。",
-      "branch": "module-bridge"
+      "description": "三层桥架与连接件库，含 1.0 和 2.0。"
     },
     "building": {
       "name": "建筑模型",
@@ -24,8 +23,7 @@
         "水解工段三维工程/建筑模型"
       ],
       "exclude": [],
-      "description": "浏览厂房结构、门窗和开孔，并进行测量。",
-      "branch": "module-building"
+      "description": "浏览厂房结构、门窗和开孔，并进行测量。"
     },
     "equipment": {
       "name": "设备模型",
@@ -36,8 +34,7 @@
         "水解工段三维工程/设备模型"
       ],
       "exclude": [],
-      "description": "按位号浏览本体、基础、图纸及泵样模。",
-      "branch": "module-equipment"
+      "description": "按位号浏览本体、基础、图纸及泵样模。"
     },
     "assembly": {
       "name": "总装工程",
@@ -51,8 +48,7 @@
         "水解工段三维工程/总装工程"
       ],
       "exclude": [],
-      "description": "组合查看建筑、桥架、设备和基础，选择模型版本与安装方案。",
-      "branch": "module-assembly"
+      "description": "组合查看建筑、桥架、设备和基础，选择模型版本与安装方案。"
     }
   }
 }
