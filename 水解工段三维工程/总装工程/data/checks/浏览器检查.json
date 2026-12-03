@@ -1,0 +1,41 @@
+{
+  "offline_file_url": true,
+  "counts": {
+    "equipment": 78,
+    "foundation": 52,
+    "bridge": 112,
+    "wall": 4,
+    "opening": 20,
+    "structure": 88,
+    "frame": 4,
+    "stair": 112,
+    "room": 14,
+    "room_roof": 3,
+    "room_column": 8,
+    "guard": 36,
+    "floor": 4,
+    "roof": 9
+  },
+  "unplaced": 21,
+  "errors": [],
+  "missing": [],
+  "network_requests": [],
+  "controls": [
+    "内部总览",
+    "待定位",
+    "搜索",
+    "聚焦",
+    "隔离",
+    "标高筛选",
+    "剖切",
+    "复位",
+    "俯视",
+    "标签",
+    "模块开关",
+    "测量初始化",
+    "三个子模块入口"
+  ],
+  "version": "0.5-structural-foundation-placement",
+  "tested_entry": "独立离线包_20261125\\项目总装_结构基础定位版\\index.html",
+  "source_viewer_identical": true
+}

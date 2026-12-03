@@ -1,0 +1,47 @@
+{
+  "name": "稀碱输送泵基础",
+  "dimensions_mm": [
+    1100,
+    900,
+    850
+  ],
+  "top_above_ground_mm": 250,
+  "bottom_below_ground_mm": 600,
+  "hole_xy_mm": [
+    [
+      -300,
+      -210
+    ],
+    [
+      -300,
+      210
+    ],
+    [
+      240,
+      -210
+    ],
+    [
+      240,
+      210
+    ]
+  ],
+  "holes_mm": [
+    120,
+    120,
+    500
+  ],
+  "grout_mm": 50,
+  "source_drawing": "equipment-library/equipment-drawings/金昌二期结晶冷却工序泵基础2026.4.13发金昌.dxf",
+  "source_sha256": "777a52091cf8e03142f0bf43af71a03e33ee468beaf451b903c29d359a6d7e24",
+  "handles": [
+    "2EEA",
+    "2F3F",
+    "2F94",
+    "3043",
+    "3049"
+  ],
+  "drawing_to_mm_scale": 0.25,
+  "dimension_policy": "采用标注/标高；非直接按图面1:1",
+  "note": "本体沿用示意；新增基础按图；本体居中暂装，底脚/预留孔配合待核",
+  "unresolved": "本体沿用示意；新增基础按图；本体居中暂装，底脚/预留孔配合待核"
+}

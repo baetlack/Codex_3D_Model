@@ -1,0 +1,1 @@
+window.LOCAL_PROJECTS ||= {}; window.LOCAL_PROJECTS["桥架模型2.0"] = {"kind": "bridge", "version": "2.0", "bridge": "models/assembly/viewer_data.js", "name": "桥架模型2.0", "schema": 1, "full_interface": true};

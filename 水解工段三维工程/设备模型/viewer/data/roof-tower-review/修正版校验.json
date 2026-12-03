@@ -1,0 +1,14 @@
+{
+  "F41B04": {
+    "parts": 169,
+    "perforated_base_plates": 5,
+    "concrete_and_columns_unchanged": true,
+    "scope": "局部修正和网格检查；安装定位及原图冲突待核"
+  },
+  "L41B02": {
+    "parts": 60,
+    "perforated_base_plates": 4,
+    "concrete_and_columns_unchanged": true,
+    "scope": "局部修正和网格检查；安装定位及原图冲突待核"
+  }
+}

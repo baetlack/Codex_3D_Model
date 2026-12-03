@@ -1,0 +1,18 @@
+[
+  {
+    "name": "桥架模型",
+    "entry": "桥架模型/index.html"
+  },
+  {
+    "name": "设备模型",
+    "entry": "设备模型/index.html"
+  },
+  {
+    "name": "建筑模型",
+    "entry": "建筑模型/index.html"
+  },
+  {
+    "name": "总装工程",
+    "entry": "总装工程/index.html"
+  }
+]

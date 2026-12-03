@@ -1,0 +1,62 @@
+[
+  {
+    "id": "西侧低口",
+    "outer_root_radial_range": [
+      1095.4451150103323,
+      1100.0
+    ],
+    "former_flat_root": 1080,
+    "bore_open": true,
+    "saddle_join": true
+  },
+  {
+    "id": "北侧大口",
+    "outer_root_radial_range": [
+      1024.6950765959598,
+      1100.0
+    ],
+    "former_flat_root": 1080,
+    "bore_open": true,
+    "saddle_join": true
+  },
+  {
+    "id": "南侧下口",
+    "outer_root_radial_range": [
+      1058.3005244258363,
+      1100.0
+    ],
+    "former_flat_root": 1080,
+    "bore_open": true,
+    "saddle_join": true
+  },
+  {
+    "id": "南侧中下",
+    "outer_root_radial_range": [
+      1092.8746497197196,
+      1100.0
+    ],
+    "former_flat_root": 1080,
+    "bore_open": true,
+    "saddle_join": true
+  },
+  {
+    "id": "南侧中上",
+    "outer_root_radial_range": [
+      1092.8746497197196,
+      1100.0
+    ],
+    "former_flat_root": 1080,
+    "bore_open": true,
+    "saddle_join": true
+  },
+  {
+    "id": "南侧上口",
+    "outer_root_radial_range": [
+      1092.8746497197196,
+      1100.0
+    ],
+    "former_flat_root": 1080,
+    "bore_open": true,
+    "saddle_join": true
+  }
+]

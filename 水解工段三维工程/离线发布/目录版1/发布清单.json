@@ -1,0 +1,32 @@
+{
+  "桥架模型1.0.zip": {
+    "version": "1.0",
+    "files": 352,
+    "sha256": "6b46b120adf362a04aa51dee0db0c823d04e69c50b014aeba132ed5d1caaa7a6"
+  },
+  "桥架模型2.0.zip": {
+    "version": "2.0",
+    "files": 355,
+    "sha256": "0333df205c868d04cc39b11c77016beae861de1a2fc13f1e26a3fa5d81045ab3"
+  },
+  "设备模型1.0.zip": {
+    "version": "1.0",
+    "files": 905,
+    "sha256": "53bb960ac928dd1be5d954c73e74f04f649b74b1fba1523e66da34334dbc7780"
+  },
+  "设备模型2.0.zip": {
+    "version": "2.0",
+    "files": 1239,
+    "sha256": "8c219a865bc5eb5eaa63520d9f25be99188a548865cb27b0f85267c394a9eae8"
+  },
+  "建筑模型.zip": {
+    "version": "当前",
+    "files": 29,
+    "sha256": "27d93d24dafa3f55df681ff58bf1545b9b810b2a2b01ce2d4d1d861139ed5226"
+  },
+  "总装工程.zip": {
+    "version": "当前",
+    "files": 102,
+    "sha256": "6dbcd9a6e591b29b7eaae500e08e6caeadb8326004e3d149ed13efff26c5b365"
+  }
+}

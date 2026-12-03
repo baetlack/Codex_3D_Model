@@ -1,0 +1,14 @@
+{
+  "kind": "assembly",
+  "version": "当前",
+  "scan": [
+    "桥架模型1.0",
+    "桥架模型2.0",
+    "设备模型1.0",
+    "设备模型2.0",
+    "建筑模型"
+  ],
+  "name": "总装工程",
+  "schema": 1,
+  "full_interface": true
+}

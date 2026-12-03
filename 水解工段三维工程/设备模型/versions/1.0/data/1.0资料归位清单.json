@@ -1,0 +1,26 @@
+{
+  "moved": 626,
+  "duplicates_removed": 99,
+  "preexisting_unresolved_links": [
+    [
+      "viewer/snapshot/equipment-library/index.html",
+      "schematic/models.js"
+    ],
+    [
+      "viewer/snapshot/equipment-library/index.html",
+      "schematic/ledger_data.js"
+    ],
+    [
+      "viewer/snapshot/equipment-library/index.html",
+      "../水解桥架工程/models/models/设备基础_20261106/foundation_data.js"
+    ],
+    [
+      "viewer/snapshot/equipment-library/index.html",
+      "orthographic_viewer.js"
+    ],
+    [
+      "viewer/snapshot/equipment-library/index.html",
+      "library_viewer.js"
+    ]
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "水解料中转泵基础",
+  "dimensions_mm": [
+    1475,
+    1095,
+    950
+  ],
+  "top_above_ground_mm": 50,
+  "bottom_below_ground_mm": 900,
+  "hole_xy_mm": [
+    [
+      -487.5,
+      -307.5
+    ],
+    [
+      -487.5,
+      307.5
+    ],
+    [
+      427.5,
+      -307.5
+    ],
+    [
+      427.5,
+      307.5
+    ]
+  ],
+  "holes_mm": [
+    120,
+    120,
+    500
+  ],
+  "grout_mm": 50,
+  "source_drawing": "equipment-library/equipment-drawings/甘肃水解料中转泵、一洗压滤供料泵基础20260602.dxf",
+  "source_sha256": "a7b40c442f01f1957da06870e9ea9f1b9907c995b1783840473dee4b55a04cfe",
+  "handles": [
+    "592",
+    "59C",
+    "5BE",
+    "5DA",
+    "5C8",
+    "5CF"
+  ],
+  "drawing_to_mm_scale": 0.5,
+  "dimension_policy": "采用标注/标高；非直接按图面1:1",
+  "note": "本体沿用示意；新增基础按图；本体居中暂装，底脚/预留孔配合待核",
+  "unresolved": "本体沿用示意；新增基础按图；本体居中暂装，底脚/预留孔配合待核"
+}

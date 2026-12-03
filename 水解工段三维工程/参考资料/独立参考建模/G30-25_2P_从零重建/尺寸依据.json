@@ -1,0 +1,25 @@
+{
+  "source_sha256": "c49d7451777fa30fd003b944f8bf5be2f8f87919a60421bb3d4358e71ee3af8c",
+  "model_policy": "全新脚本独立生成；不读取旧泵模型",
+  "dimensioned_mm": {
+    "length_rear_to_inlet": 341.5,
+    "outlet_to_inlet": 60,
+    "shaft_height": 101,
+    "outlet_top": 221,
+    "flange_outer": 115,
+    "PCD": 85,
+    "holes": "4×14",
+    "inlet_bore": 38,
+    "outlet_bore": 25,
+    "base_hole_spacing": [
+      290,
+      159
+    ]
+  },
+  "pending": [
+    "216及86横向包络含接线盒关系待核",
+    "92及底座纵向原点关系按图面暂定",
+    "未标曲面、壁厚、法兰厚、电机细节按图面比例",
+    "基础与锚栓未纳入本体；图中M12×220与基础深度标注分别保留，未推造安装结构"
+  ]
+}

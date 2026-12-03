@@ -1,0 +1,12 @@
+{
+  "卧式离心泵": {
+    "current": "horizontal-pump/model_data.js",
+    "basis": "用户确认当前A2组合为最新模板",
+    "dimensions": "比例模型，未确认厂家安装尺寸"
+  },
+  "立式离心泵": {
+    "current": "vertical-pump/model_data.js",
+    "sha256": "dfc3202ac5e6d4e058f05294aba7fdd3162e9ac1aa7f1ba404ffbda20dee1bf1",
+    "status": "用户确认当前造型，存档为最新模板"
+  }
+}

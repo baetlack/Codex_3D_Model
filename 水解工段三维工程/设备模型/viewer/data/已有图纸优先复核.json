@@ -1,0 +1,164 @@
+{
+  "date": "2026-11-21",
+  "user_objective": "依据已有设备图纸使模型更加准确、精密；尺寸有出入时明确来源，部件组成、结构及连接关系须符合图纸",
+  "primary_source_directory": "equipment-library/水解设备图纸",
+  "reference_logs": [
+    "versions/2.0/D41B01/整改说明.md",
+    "versions/2.0/L41B01/整改说明.md",
+    "versions/2.0/F41B03/整改说明.md"
+  ],
+  "acceptance_criteria": [
+    "逐项建立图纸部件/材料表与模型构件对应，核对缺项、误加、结构形式和连接关系",
+    "明示尺寸优先；图面实量需先校准各视图比例；展示近似单列",
+    "有图纸依据的外形和细部继续落实，通用旧总成不能仅改总高即视为符合",
+    "核对真实开孔、套管、盖板、支承和轴的连接，保留原图句柄及版本",
+    "检查通过与用户视觉确认分别记录，逐类确认后进入下一类"
+  ],
+  "current_class": "F41B03",
+  "current_status": "本轮复核通过，几何保持；支承未闭合，待确认",
+  "proposed_next_order": [
+    "F41B01",
+    "F41B02",
+    "F41B05",
+    "F41B06",
+    "D41B02",
+    "L41B05"
+  ],
+  "previously_reviewed_classes": [
+    "C41B01",
+    "C41B02",
+    "C41B04",
+    "D41B01",
+    "L41B01"
+  ],
+  "source_file_count": 11,
+  "covered_class_count": 12,
+  "classes": [
+    {
+      "class": "C41B01",
+      "sources": [
+        {
+          "path": "equipment-library/equipment-drawings/热水预热槽(C41B01A-B).dxf",
+          "sha256": "78767d9e3b6537ddddee22bc7de1a6834927d0349b61383461c39ac4794dc213"
+        }
+      ],
+      "focus": "复查已有逐类整改证据与当前模型；尊重已确认取舍"
+    },
+    {
+      "class": "C41B02",
+      "sources": [
+        {
+          "path": "equipment-library/equipment-drawings/钛液预热槽(C41B02A-E).dxf",
+          "sha256": "780da2ce70e1a9290e4a6986a98dabb13781605e060d24934c1fd0ac59653cb0"
+        }
+      ],
+      "focus": "复查已有逐类整改证据与当前模型；尊重已确认取舍"
+    },
+    {
+      "class": "C41B03",
+      "sources": [
+        {
+          "path": "equipment-library/equipment-drawings/稀碱预热槽(C41B03A-C).dxf",
+          "sha256": "b1378771eedd7e9d960faa1b1ceefff629ff063c1e663b46940c4f8d816ac735"
+        }
+      ],
+      "focus": "03版结构视觉确认；展示近似继续与原图对照"
+    },
+    {
+      "class": "C41B04",
+      "sources": [
+        {
+          "path": "equipment-library/equipment-drawings/偏钛酸酸冷却器(C41B04A-F).pdf",
+          "sha256": "8c694b081c48980d5e5972a697b6f7f249819741d1529c792644b876f413c239"
+        }
+      ],
+      "focus": "复查已有逐类整改证据与当前模型；尊重已确认取舍"
+    },
+    {
+      "class": "D41B01",
+      "sources": [
+        {
+          "path": "equipment-library/equipment-drawings/晶种制备槽(D41B01A-E).dxf",
+          "sha256": "7a1befb7bbc8ed9e82b5bb7585115eaaf6699c4c0ce0fc8ca2b352be3340b60c"
+        }
+      ],
+      "focus": "复查已有逐类整改证据与当前模型；尊重已确认取舍"
+    },
+    {
+      "class": "L41B01",
+      "sources": [
+        {
+          "path": "equipment-library/equipment-drawings/水解过滤器.dxf",
+          "sha256": "41447cee5d2e3ccffb55632a32358ac37af1a249432ed1c4193630d07a71ed62"
+        }
+      ],
+      "focus": "复查已有逐类整改证据与当前模型；尊重已确认取舍"
+    },
+    {
+      "class": "F41B01",
+      "sources": [
+        {
+          "path": "equipment-library/equipment-drawings/偏钛酸缓冲槽(F4101A-B1～4).dxf",
+          "sha256": "753ab0508cb03f6fe5ef33280ebae6436c4c9f7852b124e3299aed5fa905057d"
+        }
+      ],
+      "focus": "搅拌安装总成、m检视窗、各复合接口及底型钢结构"
+    },
+    {
+      "class": "F41B02",
+      "sources": [
+        {
+          "path": "equipment-library/equipment-drawings/钛液事故槽(F41B02)稀碱配置槽(F41B05)稀碱储槽(F41B06).dxf",
+          "sha256": "3bf2340412eecbabf7aff3bf2f8a60053656aa4405473aaf2945459c28d434ce"
+        }
+      ],
+      "focus": "共图槽顶盖、搅拌安装、侧口及各用途适用性"
+    },
+    {
+      "class": "F41B05",
+      "sources": [
+        {
+          "path": "equipment-library/equipment-drawings/钛液事故槽(F41B02)稀碱配置槽(F41B05)稀碱储槽(F41B06).dxf",
+          "sha256": "3bf2340412eecbabf7aff3bf2f8a60053656aa4405473aaf2945459c28d434ce"
+        }
+      ],
+      "focus": "逐项核对共图适用结构与接口，保留类型轴系依据"
+    },
+    {
+      "class": "F41B06",
+      "sources": [
+        {
+          "path": "equipment-library/equipment-drawings/钛液事故槽(F41B02)稀碱配置槽(F41B05)稀碱储槽(F41B06).dxf",
+          "sha256": "3bf2340412eecbabf7aff3bf2f8a60053656aa4405473aaf2945459c28d434ce"
+        }
+      ],
+      "focus": "逐项核对共图适用结构与接口，保留类型轴系依据"
+    },
+    {
+      "class": "D41B02",
+      "sources": [
+        {
+          "path": "equipment-library/equipment-drawings/水解槽(D41B02A-E1～3).dxf",
+          "sha256": "8dc1f5d38e00653b9eb7e591d58dbbd892e1fa6257483fc8cdb95d38d673d548"
+        }
+      ],
+      "focus": "用户2026-11-23授权整类按图修改核心；复核记录见03版图纸模型构件对应"
+    },
+    {
+      "class": "L41B05",
+      "sources": [
+        {
+          "path": "equipment-library/equipment-drawings/水解蒸汽分汽缸(L41B05).dxf",
+          "sha256": "b79f570b4318a6f21a3539673c81e9b175c27c3f4bab58d18ace1bf72453b10f"
+        },
+        {
+          "path": "equipment-library/equipment-drawings/水解蒸汽分汽缸(L41B05).pdf",
+          "sha256": "677a0d119ba34b1ddd09aa919a412cfe1f4fbc56b30b75b15671fa4bcf9cf6fc"
+        }
+      ],
+      "focus": "DXF/PDF交叉核对上口、下口、封头及两鞍座"
+    }
+  ],
+  "F41B03": "本批目录暂无本类完整设备总图；继续依据已存俯视/基础资料，新增构造须有图纸证据",
+  "delivery": "本地修改、预览、检查和历史归档；用户明确要求同步GitHub后才上传"
+}

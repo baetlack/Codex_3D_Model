@@ -1,0 +1,250 @@
+{
+  "id": "F41B01",
+  "group": "F41B01",
+  "name": "偏钛酸缓冲槽",
+  "version": "2.0-F41B01-02",
+  "units": "mm",
+  "source_drawing": "equipment-library/equipment-drawings/偏钛酸缓冲槽(F4101A-B1～4).dxf",
+  "source_sha256": "753ab0508cb03f6fe5ef33280ebae6436c4c9f7852b124e3299aed5fa905057d",
+  "scope": "外部本体/接口、基础配合与安装复核；不展开内部工艺构造",
+  "dimensions_mm": {
+    "nominal_inner_diameter_mm": 5000,
+    "steel_outer_diameter_mm": 5020,
+    "nominal_body_height_mm": 5900,
+    "body_base_mm": 162,
+    "cover_top_mm": 6062,
+    "bottom_member_height_mm": 150,
+    "bottom_plate_diameter_mm": 5100,
+    "bottom_plate_thickness_mm": 12,
+    "cover_diameter_mm": 5220,
+    "cover_thickness_mm": 12,
+    "mixer_display_height_mm": 2693.9271,
+    "ring_bolt_count": 40,
+    "ring_bolt_PCD_mm": 5140
+  },
+  "bounds_mm": [
+    5380.0,
+    5220.0,
+    8755.9271
+  ],
+  "ports": [
+    {
+      "id": "a/n1",
+      "DN": 200,
+      "face_center_mm": [
+        1999.999999999999,
+        0.0,
+        6362.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "neck_OD_mm": 219.0,
+      "flange_OD_mm": 340,
+      "flange_thickness_mm": 18,
+      "outer_DN": 250,
+      "outside_flange_OD_mm": 395,
+      "cover_thickness_display_mm": 10
+    },
+    {
+      "id": "c/n2",
+      "DN": 150,
+      "face_center_mm": [
+        -1999.9999999999995,
+        0.0,
+        6362.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "neck_OD_mm": 159.0,
+      "flange_OD_mm": 285,
+      "flange_thickness_mm": 18,
+      "outer_DN": 200,
+      "outside_flange_OD_mm": 340,
+      "cover_thickness_display_mm": 10
+    },
+    {
+      "id": "d",
+      "DN": 200,
+      "face_center_mm": [
+        1628.9898912080862,
+        1160.3413007998379,
+        6212.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "neck_OD_mm": 219.0,
+      "flange_OD_mm": 340,
+      "flange_thickness_mm": 18
+    },
+    {
+      "id": "e",
+      "DN": 200,
+      "face_center_mm": [
+        -1414.2135623730946,
+        -1414.2135623730774,
+        6212.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "neck_OD_mm": 219.0,
+      "flange_OD_mm": 340,
+      "flange_thickness_mm": 18
+    },
+    {
+      "id": "f",
+      "DN": 80,
+      "face_center_mm": [
+        0.0,
+        1749.999999999999,
+        6162.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "neck_OD_mm": 89.0,
+      "flange_OD_mm": 200,
+      "flange_thickness_mm": 18
+    },
+    {
+      "id": "h",
+      "DN": 500,
+      "face_center_mm": [
+        -9.094947017729282e-13,
+        -2000.000000000001,
+        6212.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "neck_OD_mm": 530.0,
+      "flange_OD_mm": 620,
+      "flange_thickness_mm": 18
+    },
+    {
+      "id": "b",
+      "DN": 400,
+      "face_center_mm": [
+        2770.0,
+        0.0,
+        362.0
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "neck_OD_mm": 426.0,
+      "flange_OD_mm": 565,
+      "flange_thickness_mm": 18,
+      "wall_mm": 10,
+      "ceramic_OD_mm": 356,
+      "ceramic_bore_mm": 300,
+      "ceramic_length_mm": 400,
+      "source_handles": [
+        "2F997",
+        "2F9A2"
+      ]
+    },
+    {
+      "id": "k",
+      "DN": 800,
+      "face_center_mm": [
+        1986.9700551341987,
+        1986.9700551341984,
+        1062.0
+      ],
+      "normal": [
+        0.7071067811865475,
+        0.7071067811865475,
+        0.0
+      ],
+      "neck_OD_mm": 820.0,
+      "flange_OD_mm": 1000,
+      "flange_thickness_mm": 38,
+      "closure": "带盖侧人孔",
+      "cover_thickness_mm": 38,
+      "handle_scope": "图示提手按比例表达；未标细部不作制造尺寸"
+    },
+    {
+      "id": "g",
+      "DN": 65,
+      "face_center_mm": [
+        -1897.3125079173928,
+        -1897.3125079173928,
+        962.0
+      ],
+      "normal": [
+        -0.6123724356957945,
+        -0.6123724356957945,
+        0.5
+      ],
+      "neck_OD_mm": 76.0,
+      "flange_OD_mm": 185,
+      "flange_thickness_mm": 18,
+      "ceramic_OD_mm": 52,
+      "ceramic_bore_mm": 32,
+      "inner_DN": 32,
+      "ceramic_length_display_mm": 200,
+      "source_handles": [
+        "1A470",
+        "1C9E5",
+        "2F98E"
+      ]
+    },
+    {
+      "id": "m",
+      "role": "检视口",
+      "opening_mm": [
+        3000,
+        500
+      ],
+      "face_center_mm": [
+        0,
+        0,
+        6112
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "source_handle": "1A489"
+    }
+  ],
+  "datum": "设备最低承托面Z0；D41B02沿用确认档案Z0；安装表保持原XYZ/旋转",
+  "limits": [
+    "罐体、底板、主盖厚度与衬里尺寸口径仍需逐项复核，本轮以外部结构对应为主。",
+    "底型钢高度150、间距500有图示；75宽10厚翼缘为展示近似。",
+    "m开口3000×500、盖宽690及槽钢中心距786按图；框高50、盖厚12、支承截面为展示近似。",
+    "高座顶标高按盖面上280及展示顶法兰30表达，开窗机架1430按图；高座外廓由俯视240/280半径引用，侧视完整型式仍需细图核对。",
+    "减速机与电机沿用精细通用网格；型号BLD7.5-6-87及SJ100A记录，外购件细节尚未逐项一致。",
+    "a/n1与c/n2穿管盖厚10为展示值；g瓷管长度暂按接口伸出200展示，端部装配细部待核。",
+    "设备绝对工艺方位及安装标高待核；内部盘管、衬里和叶轮未展开。"
+  ],
+  "detail_level": "采用已接受的C41B02工程展示风格；无依据细部不作制造确认",
+  "qty": 8,
+  "current_files": {
+    "model": "versions/2.0/F41B01/models/model_data.js",
+    "glb": "versions/2.0/F41B01/models/F41B01.glb",
+    "obj": "versions/2.0/F41B01/models/F41B01.obj",
+    "parameters": "parameters/F41B01.json",
+    "installation": "versions/2.0/F41B01/安装表.json"
+  },
+  "review_status": "顶部外部结构修正，待用户确认"
+}

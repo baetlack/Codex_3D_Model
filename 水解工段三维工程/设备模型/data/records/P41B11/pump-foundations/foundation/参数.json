@@ -1,0 +1,20 @@
+{
+  "name": "密封水循环泵基础",
+  "dimensions_mm": [
+    950,
+    500,
+    200
+  ],
+  "top_above_ground_mm": 200,
+  "bottom_below_ground_mm": 0,
+  "hole_xy_mm": [],
+  "holes_mm": null,
+  "grout_mm": null,
+  "source_drawing": null,
+  "source_sha256": null,
+  "handles": [],
+  "drawing_to_mm_scale": null,
+  "dimension_policy": "采用标注/标高；非直接按图面1:1",
+  "note": "缺少基础图纸；按用户要求仿泵基础，高200mm暂定，长宽按本体包络外放100mm/侧并向上取整50mm；不推造孔位",
+  "unresolved": "缺少基础图纸；按用户要求仿泵基础，高200mm暂定，长宽按本体包络外放100mm/侧并向上取整50mm；不推造孔位"
+}

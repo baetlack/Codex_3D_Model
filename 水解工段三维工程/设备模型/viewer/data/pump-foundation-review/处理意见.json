@@ -1,0 +1,569 @@
+{
+  "classes": {
+    "P41B01": {
+      "name": "水解料中转泵",
+      "equipment": "versions/2.0/pump-foundations/P41B01/models/model_data.js",
+      "body_source": "水解桥架工程/models/models/设备基础_20261106/clean-models/P41B01/model_data.js",
+      "body_source_sha256": "7fde06611babafc4f5b7c5fa262c944524508a0d190429941e8d834bdc83ac9f",
+      "vertical": false,
+      "body_bounds_mm": [
+        [
+          0,
+          -297.5,
+          29.80000000000001
+        ],
+        [
+          2150.0,
+          298.0,
+          715
+        ]
+      ],
+      "body_center_xy_mm": [
+        1075.0,
+        0.25
+      ],
+      "body_min_z_mm": 29.80000000000001,
+      "note": "本体沿用示意；新增基础按图；本体居中暂装，底脚/预留孔配合待核",
+      "foundation": "versions/2.0/pump-foundations/P41B01/foundation/model_data.js",
+      "foundation_spec": {
+        "name": "水解料中转泵基础",
+        "dimensions_mm": [
+          1475,
+          1095,
+          950
+        ],
+        "top_above_ground_mm": 50,
+        "bottom_below_ground_mm": 900,
+        "hole_xy_mm": [
+          [
+            -487.5,
+            -307.5
+          ],
+          [
+            -487.5,
+            307.5
+          ],
+          [
+            427.5,
+            -307.5
+          ],
+          [
+            427.5,
+            307.5
+          ]
+        ],
+        "holes_mm": [
+          120,
+          120,
+          500
+        ],
+        "grout_mm": 50,
+        "source_drawing": "equipment-library/equipment-drawings/甘肃水解料中转泵、一洗压滤供料泵基础20260602.dxf",
+        "source_sha256": "a7b40c442f01f1957da06870e9ea9f1b9907c995b1783840473dee4b55a04cfe",
+        "handles": [
+          "592",
+          "59C",
+          "5BE",
+          "5DA",
+          "5C8",
+          "5CF"
+        ],
+        "drawing_to_mm_scale": 0.5,
+        "dimension_policy": "采用标注/标高；非直接按图面1:1",
+        "note": "本体沿用示意；新增基础按图；本体居中暂装，底脚/预留孔配合待核",
+        "unresolved": "本体沿用示意；新增基础按图；本体居中暂装，底脚/预留孔配合待核"
+      }
+    },
+    "P41B02": {
+      "name": "一洗压滤供料泵",
+      "equipment": "versions/2.0/pump-foundations/P41B02/models/model_data.js",
+      "body_source": "水解桥架工程/models/models/设备基础_20261106/clean-models/P41B02/model_data.js",
+      "body_source_sha256": "3735bb43cc3909d40ee54fcbd7ec91951935866047a29748ee3d39213bea3677",
+      "vertical": false,
+      "body_bounds_mm": [
+        [
+          0,
+          -249.6,
+          26.00000000000003
+        ],
+        [
+          2025.0,
+          260.0,
+          624
+        ]
+      ],
+      "body_center_xy_mm": [
+        1012.5,
+        5.200000000000003
+      ],
+      "body_min_z_mm": 26.00000000000003,
+      "note": "本体沿用示意；新增基础按图；本体居中暂装，底脚/预留孔配合待核",
+      "foundation": "versions/2.0/pump-foundations/P41B02/foundation/model_data.js",
+      "foundation_spec": {
+        "name": "一洗压滤供料泵基础",
+        "dimensions_mm": [
+          1405,
+          1040,
+          1040
+        ],
+        "top_above_ground_mm": 440,
+        "bottom_below_ground_mm": 600,
+        "hole_xy_mm": [
+          [
+            -452.5,
+            -280
+          ],
+          [
+            -452.5,
+            280
+          ],
+          [
+            352.5,
+            -280
+          ],
+          [
+            352.5,
+            280
+          ]
+        ],
+        "holes_mm": [
+          120,
+          120,
+          500
+        ],
+        "grout_mm": null,
+        "source_drawing": "equipment-library/equipment-drawings/甘肃水解料中转泵、一洗压滤供料泵基础20260602.dxf",
+        "source_sha256": "a7b40c442f01f1957da06870e9ea9f1b9907c995b1783840473dee4b55a04cfe",
+        "handles": [
+          "606",
+          "5FC",
+          "620",
+          "63F",
+          "636",
+          "63C"
+        ],
+        "drawing_to_mm_scale": 0.5,
+        "dimension_policy": "采用标注/标高；非直接按图面1:1",
+        "note": "本体沿用示意；新增基础按图；本体居中暂装，底脚/预留孔配合待核",
+        "unresolved": "本体示意，不确认孔位与底脚配合；P41B02二次浇筑面层厚度未单列，不补造"
+      }
+    },
+    "P41B03": {
+      "name": "钛液事故泵",
+      "equipment": "versions/2.0/pump-foundations/P41B03/models/model_data.js",
+      "body_source": "水解桥架工程/models/models/设备基础_20261106/clean-models/P41B03/model_data.js",
+      "body_source_sha256": "dbbe1b2d62faaca4e214f3ea016d398aecfca30d8166a5e4f5204fde17b6f705",
+      "vertical": false,
+      "body_bounds_mm": [
+        [
+          0,
+          -249.6,
+          26.00000000000003
+        ],
+        [
+          1480.0,
+          260.0,
+          624
+        ]
+      ],
+      "body_center_xy_mm": [
+        740.0,
+        5.200000000000003
+      ],
+      "body_min_z_mm": 26.00000000000003,
+      "note": "本体沿用示意；新增基础按图；本体居中暂装，底脚/预留孔配合待核",
+      "foundation": "versions/2.0/pump-foundations/P41B03/foundation/model_data.js",
+      "foundation_spec": {
+        "name": "钛液事故泵基础",
+        "dimensions_mm": [
+          1100,
+          900,
+          850
+        ],
+        "top_above_ground_mm": 250,
+        "bottom_below_ground_mm": 600,
+        "hole_xy_mm": [
+          [
+            -300,
+            -210
+          ],
+          [
+            -300,
+            210
+          ],
+          [
+            240,
+            -210
+          ],
+          [
+            240,
+            210
+          ]
+        ],
+        "holes_mm": [
+          120,
+          120,
+          500
+        ],
+        "grout_mm": 50,
+        "source_drawing": "equipment-library/equipment-drawings/金昌二期结晶冷却工序泵基础2026.4.13发金昌.dxf",
+        "source_sha256": "777a52091cf8e03142f0bf43af71a03e33ee468beaf451b903c29d359a6d7e24",
+        "handles": [
+          "2EEA",
+          "2F3F",
+          "2F94",
+          "3043",
+          "3049"
+        ],
+        "drawing_to_mm_scale": 0.25,
+        "dimension_policy": "采用标注/标高；非直接按图面1:1",
+        "note": "本体沿用示意；新增基础按图；本体居中暂装，底脚/预留孔配合待核",
+        "unresolved": "本体沿用示意；新增基础按图；本体居中暂装，底脚/预留孔配合待核"
+      }
+    },
+    "P41B04": {
+      "name": "水解喷淋增压泵",
+      "equipment": "versions/2.0/pump-foundations/P41B04/models/model_data.js",
+      "body_source": "水解桥架工程/models/models/设备基础_20261106/clean-models/P41B04/model_data.js",
+      "body_source_sha256": "790804d37839fd35765a870c4afd84a446bbe749efcf805d0033b1c2e0cfef80",
+      "vertical": true,
+      "body_bounds_mm": [
+        [
+          -172.5,
+          -147.0,
+          0
+        ],
+        [
+          172.5,
+          147.0,
+          459.81
+        ]
+      ],
+      "body_center_xy_mm": [
+        0.0,
+        0.0
+      ],
+      "body_min_z_mm": 0,
+      "note": "立式管道泵；缺少基础图纸；原模型仅刚性转为立式，安装高度暂定"
+    },
+    "P41B05": {
+      "name": "稀碱中转泵",
+      "equipment": "versions/2.0/pump-foundations/P41B05/models/model_data.js",
+      "body_source": "水解桥架工程/models/models/设备基础_20261106/clean-models/P41B05/model_data.js",
+      "body_source_sha256": "dbbe1b2d62faaca4e214f3ea016d398aecfca30d8166a5e4f5204fde17b6f705",
+      "vertical": false,
+      "body_bounds_mm": [
+        [
+          0,
+          -249.6,
+          26.00000000000003
+        ],
+        [
+          1480.0,
+          260.0,
+          624
+        ]
+      ],
+      "body_center_xy_mm": [
+        740.0,
+        5.200000000000003
+      ],
+      "body_min_z_mm": 26.00000000000003,
+      "note": "本体沿用示意；新增基础按图；本体居中暂装，底脚/预留孔配合待核",
+      "foundation": "versions/2.0/pump-foundations/P41B05/foundation/model_data.js",
+      "foundation_spec": {
+        "name": "稀碱中转泵基础",
+        "dimensions_mm": [
+          1000,
+          800,
+          885
+        ],
+        "top_above_ground_mm": 285,
+        "bottom_below_ground_mm": 600,
+        "hole_xy_mm": [
+          [
+            -250,
+            -160
+          ],
+          [
+            -250,
+            160
+          ],
+          [
+            150,
+            -160
+          ],
+          [
+            150,
+            160
+          ]
+        ],
+        "holes_mm": [
+          120,
+          120,
+          500
+        ],
+        "grout_mm": 50,
+        "source_drawing": "equipment-library/equipment-drawings/金昌二期结晶冷却工序泵基础2026.4.13发金昌.dxf",
+        "source_sha256": "777a52091cf8e03142f0bf43af71a03e33ee468beaf451b903c29d359a6d7e24",
+        "handles": [
+          "32B1",
+          "331C",
+          "3372",
+          "341D",
+          "3423"
+        ],
+        "drawing_to_mm_scale": 0.25,
+        "dimension_policy": "采用标注/标高；非直接按图面1:1",
+        "note": "本体沿用示意；新增基础按图；本体居中暂装，底脚/预留孔配合待核",
+        "unresolved": "本体沿用示意；新增基础按图；本体居中暂装，底脚/预留孔配合待核"
+      }
+    },
+    "P41B06": {
+      "name": "稀碱输送泵",
+      "equipment": "versions/2.0/pump-foundations/P41B06/models/model_data.js",
+      "body_source": "水解桥架工程/models/models/设备基础_20261106/clean-models/P41B06/model_data.js",
+      "body_source_sha256": "dbbe1b2d62faaca4e214f3ea016d398aecfca30d8166a5e4f5204fde17b6f705",
+      "vertical": false,
+      "body_bounds_mm": [
+        [
+          0,
+          -249.6,
+          26.00000000000003
+        ],
+        [
+          1480.0,
+          260.0,
+          624
+        ]
+      ],
+      "body_center_xy_mm": [
+        740.0,
+        5.200000000000003
+      ],
+      "body_min_z_mm": 26.00000000000003,
+      "note": "本体沿用示意；新增基础按图；本体居中暂装，底脚/预留孔配合待核",
+      "foundation": "versions/2.0/pump-foundations/P41B06/foundation/model_data.js",
+      "foundation_spec": {
+        "name": "稀碱输送泵基础",
+        "dimensions_mm": [
+          1100,
+          900,
+          850
+        ],
+        "top_above_ground_mm": 250,
+        "bottom_below_ground_mm": 600,
+        "hole_xy_mm": [
+          [
+            -300,
+            -210
+          ],
+          [
+            -300,
+            210
+          ],
+          [
+            240,
+            -210
+          ],
+          [
+            240,
+            210
+          ]
+        ],
+        "holes_mm": [
+          120,
+          120,
+          500
+        ],
+        "grout_mm": 50,
+        "source_drawing": "equipment-library/equipment-drawings/金昌二期结晶冷却工序泵基础2026.4.13发金昌.dxf",
+        "source_sha256": "777a52091cf8e03142f0bf43af71a03e33ee468beaf451b903c29d359a6d7e24",
+        "handles": [
+          "2EEA",
+          "2F3F",
+          "2F94",
+          "3043",
+          "3049"
+        ],
+        "drawing_to_mm_scale": 0.25,
+        "dimension_policy": "采用标注/标高；非直接按图面1:1",
+        "note": "本体沿用示意；新增基础按图；本体居中暂装，底脚/预留孔配合待核",
+        "unresolved": "本体沿用示意；新增基础按图；本体居中暂装，底脚/预留孔配合待核"
+      }
+    },
+    "P41B07": {
+      "name": "废水输送泵",
+      "equipment": "versions/2.0/pump-foundations/P41B07/models/model_data.js",
+      "body_source": "水解桥架工程/models/models/设备基础_20261106/clean-models/P41B07/model_data.js",
+      "body_source_sha256": "615d77a0fab1bc4e5084f9fc00de5a40d6a0a1824f8fc284c2d3df8791b1ba3f",
+      "vertical": true,
+      "body_bounds_mm": [
+        [
+          -119.79174999999998,
+          -102.08170000000001,
+          0
+        ],
+        [
+          119.79175000000001,
+          102.08170000000001,
+          417.0
+        ]
+      ],
+      "body_center_xy_mm": [
+        1.4210854715202004e-14,
+        0.0
+      ],
+      "body_min_z_mm": 0,
+      "note": "立式管道泵；缺少基础图纸；原模型仅刚性转为立式，安装高度暂定"
+    },
+    "P41B08": {
+      "name": "偏钛酸转运泵",
+      "equipment": "versions/2.0/pump-foundations/P41B08/models/model_data.js",
+      "body_source": "水解桥架工程/models/models/设备基础_20261106/clean-models/P41B08/model_data.js",
+      "body_source_sha256": "3735bb43cc3909d40ee54fcbd7ec91951935866047a29748ee3d39213bea3677",
+      "vertical": false,
+      "body_bounds_mm": [
+        [
+          0,
+          -249.6,
+          26.00000000000003
+        ],
+        [
+          2025.0,
+          260.0,
+          624
+        ]
+      ],
+      "body_center_xy_mm": [
+        1012.5,
+        5.200000000000003
+      ],
+      "body_min_z_mm": 26.00000000000003,
+      "note": "本体沿用示意；新增基础按图；本体居中暂装，底脚/预留孔配合待核",
+      "foundation": "versions/2.0/pump-foundations/P41B08/foundation/model_data.js",
+      "foundation_spec": {
+        "name": "偏钛酸转运泵基础",
+        "dimensions_mm": [
+          1300,
+          1000,
+          1100
+        ],
+        "top_above_ground_mm": 500,
+        "bottom_below_ground_mm": 600,
+        "hole_xy_mm": [
+          [
+            -400,
+            -220
+          ],
+          [
+            -400,
+            220
+          ],
+          [
+            340,
+            -280
+          ],
+          [
+            340,
+            280
+          ]
+        ],
+        "holes_mm": [
+          120,
+          120,
+          500
+        ],
+        "grout_mm": 50,
+        "source_drawing": "equipment-library/equipment-drawings/金昌二期结晶冷却工序泵基础2026.4.13发金昌.dxf",
+        "source_sha256": "777a52091cf8e03142f0bf43af71a03e33ee468beaf451b903c29d359a6d7e24",
+        "handles": [
+          "6A50",
+          "6AB0",
+          "6B35",
+          "6AB0",
+          "6AD5",
+          "6BBE",
+          "6BC4"
+        ],
+        "drawing_to_mm_scale": 0.25,
+        "dimension_policy": "采用标注/标高；非直接按图面1:1",
+        "note": "本体沿用示意；新增基础按图；本体居中暂装，底脚/预留孔配合待核",
+        "unresolved": "本体沿用示意；新增基础按图；本体居中暂装，底脚/预留孔配合待核"
+      }
+    },
+    "P41B09": {
+      "name": "减温水增压泵",
+      "equipment": "versions/2.0/pump-foundations/P41B09/models/model_data.js",
+      "body_source": "水解桥架工程/models/models/设备基础_20261106/clean-models/P41B09/model_data.js",
+      "body_source_sha256": "790804d37839fd35765a870c4afd84a446bbe749efcf805d0033b1c2e0cfef80",
+      "vertical": true,
+      "body_bounds_mm": [
+        [
+          -172.5,
+          -147.0,
+          0
+        ],
+        [
+          172.5,
+          147.0,
+          459.81
+        ]
+      ],
+      "body_center_xy_mm": [
+        0.0,
+        0.0
+      ],
+      "body_min_z_mm": 0,
+      "note": "立式管道泵；缺少基础图纸；原模型仅刚性转为立式，安装高度暂定"
+    },
+    "P41B11": {
+      "name": "密封水循环泵",
+      "equipment": "versions/2.0/pump-foundations/P41B11/models/model_data.js",
+      "body_source": "水解桥架工程/models/models/设备基础_20261106/clean-models/P41B11/model_data.js",
+      "body_source_sha256": "538849de66240714d5dd695403b8d796ba8c5749668f0e37887c0132c33b4451",
+      "vertical": false,
+      "body_bounds_mm": [
+        [
+          0,
+          -124.8,
+          13.000000000000014
+        ],
+        [
+          740.0,
+          130.0,
+          312
+        ]
+      ],
+      "body_center_xy_mm": [
+        370.0,
+        2.6000000000000014
+      ],
+      "body_min_z_mm": 13.000000000000014,
+      "note": "缺少基础图纸；按用户要求仿泵基础，高200mm暂定，长宽按本体包络外放100mm/侧并向上取整50mm；不推造孔位",
+      "foundation": "versions/2.0/pump-foundations/P41B11/foundation/model_data.js",
+      "foundation_spec": {
+        "name": "密封水循环泵基础",
+        "dimensions_mm": [
+          950,
+          500,
+          200
+        ],
+        "top_above_ground_mm": 200,
+        "bottom_below_ground_mm": 0,
+        "hole_xy_mm": [],
+        "holes_mm": null,
+        "grout_mm": null,
+        "source_drawing": null,
+        "source_sha256": null,
+        "handles": [],
+        "drawing_to_mm_scale": null,
+        "dimension_policy": "采用标注/标高；非直接按图面1:1",
+        "note": "缺少基础图纸；按用户要求仿泵基础，高200mm暂定，长宽按本体包络外放100mm/侧并向上取整50mm；不推造孔位",
+        "unresolved": "缺少基础图纸；按用户要求仿泵基础，高200mm暂定，长宽按本体包络外放100mm/侧并向上取整50mm；不推造孔位"
+      }
+    }
+  },
+  "P41A08": "P41B08图纸未明示适用P41A08，暂共用类型，缺坐标不入场",
+  "F41B08": "用户澄清200mm指P41B11，槽及其基础保持不变"
+}

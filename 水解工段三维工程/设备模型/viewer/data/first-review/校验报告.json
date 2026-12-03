@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "checked_classes": [
+    "L41B05"
+  ],
+  "reviewed_groups": 35,
+  "reviewed_items": 99,
+  "model_revision_items": 58,
+  "retained_items": 41,
+  "scene_items": 72,
+  "unplaced_items": 27,
+  "original_positions_and_civil_instances": "unchanged",
+  "classes": {
+    "L41B05": {
+      "parts": 29,
+      "civil_intersection_pairs": 0
+    }
+  },
+  "limits": "通过的是来源/几何导出/版本隔离校验，未决制造及安装项不因此解除"
+}

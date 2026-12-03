@@ -1,0 +1,463 @@
+{
+  "id": "D41B02",
+  "group": "D41B02",
+  "name": "水解槽",
+  "version": "2.0-D41B02-05",
+  "units": "mm",
+  "source_drawing": "equipment-library/equipment-drawings/水解槽(D41B02A-E1～3).dxf",
+  "source_sha256": "8dc1f5d38e00653b9eb7e591d58dbbd892e1fa6257483fc8cdb95d38d673d548",
+  "scope": "外部本体/接口、基础配合与安装复核；不展开内部工艺构造",
+  "dimensions_mm": {
+    "shell_OD_mm": 5924,
+    "shell_thickness_mm": 12,
+    "shell_height_mm": 4676,
+    "bottom_thickness_mm": 16,
+    "cover_top_mm": 4749.0,
+    "p_opening_mm": [
+      1000,
+      3050
+    ],
+    "p_height_mm": 280,
+    "drive_height_mm": 2866,
+    "overall_top_mm": 7908
+  },
+  "bounds_mm": [
+    6522.8395,
+    6064.0,
+    7908.0
+  ],
+  "ports": [
+    {
+      "id": "a",
+      "DN": 250,
+      "face_center_mm": [
+        -1629.670171948918,
+        -1387.0022100414458,
+        5099.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "neck_OD_mm": 273.0,
+      "flange_OD_mm": 395,
+      "flange_thickness_mm": 18,
+      "outer_DN": 300,
+      "outside_flange_OD_mm": 445,
+      "outer_flange_height_mm": 200,
+      "cover_thickness_display_mm": 10
+    },
+    {
+      "id": "b",
+      "DN": 150,
+      "face_center_mm": [
+        1626.9687987885661,
+        1390.1699636262526,
+        5099.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "neck_OD_mm": 159.0,
+      "flange_OD_mm": 285,
+      "flange_thickness_mm": 18,
+      "outer_DN": 250,
+      "outside_flange_OD_mm": 395,
+      "outer_flange_height_mm": 200,
+      "cover_thickness_display_mm": 10
+    },
+    {
+      "id": "c",
+      "DN": 100,
+      "face_center_mm": [
+        1708.3153123575246,
+        -1288.308498532162,
+        5099.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "neck_OD_mm": 108.0,
+      "flange_OD_mm": 220,
+      "flange_thickness_mm": 18,
+      "outer_DN": 150,
+      "outside_flange_OD_mm": 285,
+      "outer_flange_height_mm": 200,
+      "cover_thickness_display_mm": 10
+    },
+    {
+      "id": "e",
+      "DN": 250,
+      "face_center_mm": [
+        928.3549749379347,
+        -1928.1486043632917,
+        4949.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "neck_OD_mm": 273.0,
+      "flange_OD_mm": 375,
+      "flange_thickness_mm": 18
+    },
+    {
+      "id": "f1",
+      "DN": 65,
+      "face_center_mm": [
+        -914.4601295061398,
+        -2045.128257746352,
+        5099.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "neck_OD_mm": 76.0,
+      "flange_OD_mm": 185,
+      "flange_thickness_mm": 18,
+      "outer_DN": 150,
+      "outside_flange_OD_mm": 285,
+      "outer_flange_height_mm": 200,
+      "cover_thickness_display_mm": 10
+    },
+    {
+      "id": "f2",
+      "DN": 65,
+      "face_center_mm": [
+        -1513.6463081663096,
+        1650.470810237932,
+        5099.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "neck_OD_mm": 76.0,
+      "flange_OD_mm": 185,
+      "flange_thickness_mm": 18,
+      "outer_DN": 150,
+      "outside_flange_OD_mm": 285,
+      "outer_flange_height_mm": 200,
+      "cover_thickness_display_mm": 10
+    },
+    {
+      "id": "f3",
+      "DN": 65,
+      "face_center_mm": [
+        2224.9579113294844,
+        254.44318518234212,
+        5099.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "neck_OD_mm": 76.0,
+      "flange_OD_mm": 185,
+      "flange_thickness_mm": 18,
+      "outer_DN": 150,
+      "outside_flange_OD_mm": 285,
+      "outer_flange_height_mm": 200,
+      "cover_thickness_display_mm": 10
+    },
+    {
+      "id": "g",
+      "DN": 600,
+      "face_center_mm": [
+        -0.5158222662761958,
+        2449.9999999999945,
+        5049.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "neck_OD_mm": 630.0,
+      "flange_OD_mm": 760,
+      "flange_thickness_mm": 18,
+      "closure": "带盖快开人孔外形",
+      "cover_thickness_display_mm": 12,
+      "quick_open_hardware": "铰链及锁紧机构缺零件详图，尚未表达"
+    },
+    {
+      "id": "j",
+      "DN": 150,
+      "face_center_mm": [
+        -887.2274168382389,
+        1945.7035165023215,
+        4849.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "neck_OD_mm": 159.0,
+      "flange_OD_mm": 285,
+      "flange_thickness_mm": 18,
+      "outer_DN": 200,
+      "outside_flange_OD_mm": 340,
+      "outer_flange_height_mm": 55,
+      "cover_thickness_display_mm": 10
+    },
+    {
+      "id": "k",
+      "DN": 80,
+      "face_center_mm": [
+        1015.9466927074048,
+        1883.468162082105,
+        4949.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "neck_OD_mm": 89.0,
+      "flange_OD_mm": 190,
+      "flange_thickness_mm": 18
+    },
+    {
+      "id": "l",
+      "DN": 80,
+      "face_center_mm": [
+        753.3393639018958,
+        2003.5141895553272,
+        4949.0
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "neck_OD_mm": 89.0,
+      "flange_OD_mm": 190,
+      "flange_thickness_mm": 18
+    },
+    {
+      "id": "d",
+      "DN": 150,
+      "face_center_mm": [
+        -3362.0,
+        4.1172625387333997e-13,
+        220.0
+      ],
+      "normal": [
+        -1.0,
+        1.2246467991473527e-16,
+        0.0
+      ],
+      "neck_OD_mm": 159.0,
+      "flange_OD_mm": 285,
+      "flange_thickness_mm": 18,
+      "outer_DN": 250,
+      "outer_flange_OD_display_mm": 395,
+      "outer_extension_mm": 200,
+      "inner_extension_mm": 200,
+      "root_center_mm": [
+        -2962.0,
+        3.6274038190744586e-13,
+        220.0
+      ],
+      "paired_top_port": null
+    },
+    {
+      "id": "h",
+      "DN": 65,
+      "face_center_mm": [
+        -1749.8239818526717,
+        2563.072403753566,
+        841.4213562373095
+      ],
+      "normal": [
+        -0.39869301052662365,
+        0.5839896260698622,
+        0.7071067811865475
+      ],
+      "neck_OD_mm": 76.0,
+      "flange_OD_mm": 185,
+      "flange_thickness_mm": 18,
+      "azimuth_basis": {
+        "handle": "1100",
+        "angle_deg": 124.32157378354273,
+        "kind": "图面中心线实量，非标注角度"
+      },
+      "root_center_mm": [
+        -1670.085379747347,
+        2446.2744785395935,
+        700.0
+      ],
+      "paired_top_port": null
+    },
+    {
+      "id": "m1",
+      "DN": 200,
+      "face_center_mm": [
+        -1290.7058007200583,
+        -2886.5762654029418,
+        1500.0
+      ],
+      "normal": [
+        -0.4081928528526434,
+        -0.9128957196087735,
+        0.0
+      ],
+      "neck_OD_mm": 219.0,
+      "flange_OD_mm": 340,
+      "flange_thickness_mm": 18,
+      "root_center_mm": [
+        -1209.0672301495297,
+        -2703.997121481187,
+        1500.0
+      ],
+      "paired_top_port": "f1"
+    },
+    {
+      "id": "m2",
+      "DN": 200,
+      "face_center_mm": [
+        -2137.18959239193,
+        2330.3786486688414,
+        1500.0
+      ],
+      "normal": [
+        -0.6758980368095922,
+        0.7369951450565596,
+        0.0
+      ],
+      "neck_OD_mm": 219.0,
+      "flange_OD_mm": 340,
+      "flange_thickness_mm": 18,
+      "root_center_mm": [
+        -2002.0099850300119,
+        2182.9796196575294,
+        1500.0
+      ],
+      "paired_top_port": "f2"
+    },
+    {
+      "id": "m3",
+      "DN": 200,
+      "face_center_mm": [
+        3141.5244538625634,
+        359.26049850146484,
+        1500.0
+      ],
+      "normal": [
+        0.9935244952127019,
+        0.11361812096820519,
+        0.0
+      ],
+      "neck_OD_mm": 219.0,
+      "flange_OD_mm": 340,
+      "flange_thickness_mm": 18,
+      "root_center_mm": [
+        2942.819554820023,
+        336.5368743078238,
+        1500.0
+      ],
+      "paired_top_port": "f3"
+    },
+    {
+      "id": "n",
+      "DN": 300,
+      "face_center_mm": [
+        2403.9604400791472,
+        2054.0735630776403,
+        1500.0
+      ],
+      "normal": [
+        0.7602657938264222,
+        0.6496121325356231,
+        0.0
+      ],
+      "neck_OD_mm": 325.0,
+      "flange_OD_mm": 445,
+      "flange_thickness_mm": 18,
+      "root_center_mm": [
+        2251.9072813138628,
+        1924.1511365705157,
+        1500.0
+      ],
+      "paired_top_port": "b"
+    },
+    {
+      "id": "t",
+      "DN": 600,
+      "face_center_mm": [
+        2264.1559133593255,
+        -2264.1559133593255,
+        700.0
+      ],
+      "normal": [
+        0.7071067811865476,
+        -0.7071067811865476,
+        0.0
+      ],
+      "neck_OD_mm": 630.0,
+      "flange_OD_mm": 720,
+      "flange_thickness_mm": 18,
+      "closure": "带盖侧人孔",
+      "cover_thickness_mm": 8,
+      "handle_scope": "图示提手按比例表达；未标细部不作制造尺寸",
+      "root_center_mm": [
+        2094.450285874554,
+        -2094.450285874554,
+        700.0
+      ],
+      "paired_top_port": null
+    }
+  ],
+  "datum": "设备最低承托面Z0；D41B02沿用确认档案Z0；安装表保持原XYZ/旋转",
+  "limits": [
+    "h按图面中心线1100置于约124.32°，与m2约132.52°错开；顶部推断加强筋已删除。图示结构已逐项表达；未标法兰厚、加强板位置/截面及驱动细部为展示值，不作制造确认。",
+    "顶盖标高链暂按4702+27+20=4749；p高280、盖13、驱动2866对应最高7908。图形实量与标注不一致，27层归属及局部装配基准仍待详图复核。",
+    "槽体钢壳按BOM外径5924、壁12、高4676，底板16；侧口标高沿用主视底面基准。",
+    "槽壁及衬里已按侧口开孔；曲面相贯采用展开网格近似。内部瓷砖按连续层表达，砌缝与胶泥分层未展开。",
+    "内部叶片按图示包络；叶片截面、蒸汽弯头半径和安装卡箍细部为图面近似。",
+    "g快开人孔的铰链/锁紧零件缺详图，仍待核。",
+    "设备原XYZ/旋转、基础、其他设备及1.0保持；工艺绝对方位待核。"
+  ],
+  "detail_level": "采用已接受的C41B02工程展示风格；无依据细部不作制造确认",
+  "qty": 15,
+  "current_files": {
+    "model": "versions/2.0/D41B02/models/model_data.js",
+    "glb": "versions/2.0/D41B02/models/D41B02.glb",
+    "obj": "versions/2.0/D41B02/models/D41B02.obj",
+    "parameters": "parameters/D41B02.json",
+    "installation": "versions/2.0/D41B02/安装表.json"
+  },
+  "review_status": "05版：已删除顶部加强筋及筒身三道加强环，待视觉确认",
+  "side_elevation_review": {
+    "date": "2026-11-23",
+    "basis": "图纸主视尺寸链：d220；t=220+480=700；n=700+800=1500；m=1140+360=1500",
+    "changed_parts": [
+      "接口_m1接管",
+      "接口_m1法兰",
+      "接口_m2接管",
+      "接口_m2法兰",
+      "接口_m3接管",
+      "接口_m3法兰",
+      "接口_n接管",
+      "接口_n法兰",
+      "接口_t接管",
+      "接口_t法兰",
+      "接口_t_人孔盖",
+      "接口_t_提手支脚-1",
+      "接口_t_提手支脚1",
+      "接口_t_提手"
+    ],
+    "scope": "仅本次侧口高度；结构与方位继续复核"
+  }
+}

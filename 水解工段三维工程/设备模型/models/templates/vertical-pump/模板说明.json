@@ -1,0 +1,9 @@
+{
+  "name": "立式离心泵模型模板",
+  "date": "2026-11-26",
+  "status": "用户确认当前造型，存档为最新模板",
+  "source": "models/previews/vertical/model_data.js",
+  "sha256": "dfc3202ac5e6d4e058f05294aba7fdd3162e9ac1aa7f1ba404ffbda20dee1bf1",
+  "scope": "外形模板；尺寸、接口标准及厂家安装适用性未确认",
+  "geometry": "微弧圆盘壳体、偏接左管、右侧弯管、下部鼓腔、四向钢板支撑及电机组件"
+}

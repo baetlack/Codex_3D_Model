@@ -1,0 +1,402 @@
+{
+  "date": "2026-11-24",
+  "meaning": "资料分类不等于整改或安装验收状态；原逐类整改状态保留在详情",
+  "categories": [
+    "本体及基础有图纸",
+    "本体有图纸·支承待核",
+    "本体资料有限·基础有图",
+    "示意模型·资料不足"
+  ],
+  "classes": {
+    "C41B01": {
+      "category": "本体及基础有图纸",
+      "basis": "本体有适用设备图，基础或支架有对应图纸；尺寸差异、局部细节及安装待核事项仍见整改记录。",
+      "equipment_sources": [
+        "equipment-library/equipment-drawings/热水预热槽(C41B01A-B).dxf"
+      ],
+      "revision_record": {
+        "version": "2.0-C41B01-02",
+        "equipment": "versions/2.0/C41B01/models/model_data.js",
+        "placements": "versions/2.0/C41B01/安装表.json",
+        "support_review": "versions/2.0/C41B01/支承复核.json",
+        "orientation_review": "new-factory-layout-pending",
+        "status": "逐类复核02：修正c1/c2瓷衬出口；h盖、原基础和位置保持，待用户确认",
+        "foundation": "versions/2.0/C41B01/foundation/C41B01/model_data.js"
+      },
+      "user_skip_record": null
+    },
+    "C41B02": {
+      "category": "本体及基础有图纸",
+      "basis": "本体有适用设备图，基础或支架有对应图纸；尺寸差异、局部细节及安装待核事项仍见整改记录。",
+      "equipment_sources": [
+        "equipment-library/equipment-drawings/钛液预热槽(C41B02A-E).dxf"
+      ],
+      "revision_record": {
+        "version": "2.0-C41B02-02",
+        "equipment": "versions/2.0/C41B02/models/model_data.js",
+        "foundation": "versions/2.0/C41B02/foundation/model_data.js",
+        "placements": "versions/2.0/C41B02/安装表.json",
+        "status": "用户已接受外形及精度为基准；POS与绝对方位待核"
+      },
+      "user_skip_record": null
+    },
+    "C41B03": {
+      "category": "本体及基础有图纸",
+      "basis": "本体有适用设备图，基础或支架有对应图纸；尺寸差异、局部细节及安装待核事项仍见整改记录。",
+      "equipment_sources": [
+        "equipment-library/equipment-drawings/稀碱预热槽(C41B03A-C).dxf"
+      ],
+      "revision_record": {
+        "version": "2.0-C41B03-03",
+        "equipment": "versions/2.0/C41B03/models/model_data.js",
+        "placements": "versions/2.0/C41B03/安装表.json",
+        "support_review": "versions/2.0/C41B03/支承复核.json",
+        "orientation_review": "new-factory-layout-pending",
+        "status": "外部安装结构已修正，待用户视觉确认",
+        "foundation": "versions/2.0/C41B03/foundation/C41B03/model_data.js"
+      },
+      "user_skip_record": null
+    },
+    "C41B04": {
+      "category": "本体及基础有图纸",
+      "basis": "本体有适用设备图，基础或支架有对应图纸；尺寸差异、局部细节及安装待核事项仍见整改记录。",
+      "equipment_sources": [
+        "equipment-library/equipment-drawings/偏钛酸酸冷却器(C41B04A-F).pdf"
+      ],
+      "revision_record": {
+        "version": "2.0-C41B04-02",
+        "equipment": "versions/2.0/C41B04/models/model_data.js",
+        "foundation": "versions/2.0/C41B04/supports/model_data.js",
+        "foundation_single": "versions/2.0/C41B04/supports/single/model_data.js",
+        "placements": "versions/2.0/C41B04/安装表.json",
+        "support_placements": "versions/2.0/C41B04/支架安装表.json",
+        "status": "02版删除无充分依据的外露大环/杆/弹簧/螺母；设备位置和钢架保持"
+      },
+      "user_skip_record": null
+    },
+    "D41B01": {
+      "category": "本体及基础有图纸",
+      "basis": "本体有适用设备图，基础或支架有对应图纸；尺寸差异、局部细节及安装待核事项仍见整改记录。",
+      "equipment_sources": [
+        "equipment-library/equipment-drawings/晶种制备槽(D41B01A-E).dxf"
+      ],
+      "revision_record": {
+        "version": "2.0-D41B01-01",
+        "equipment": "versions/2.0/D41B01/models/model_data.js",
+        "foundation": "versions/2.0/D41B01/supports/model_data.js",
+        "foundation_single": "versions/2.0/D41B01/supports/model_data.js",
+        "placements": "versions/2.0/D41B01/安装表.json",
+        "support_placements": "versions/2.0/D41B01/支架安装表.json",
+        "status": "5台新本体与BC/DE成对支架；平剖面槽距100差异、A支架/新接口绝对方位待核"
+      },
+      "user_skip_record": null
+    },
+    "D41B02": {
+      "category": "本体及基础有图纸",
+      "basis": "本体有适用设备图，基础或支架有对应图纸；尺寸差异、局部细节及安装待核事项仍见整改记录。",
+      "equipment_sources": [
+        "equipment-library/equipment-drawings/水解槽(D41B02A-E1～3).dxf"
+      ],
+      "revision_record": {
+        "version": "2.0-D41B02-05",
+        "equipment": "versions/2.0/D41B02/models/model_data.js",
+        "placements": "versions/2.0/D41B02/安装表.json",
+        "support_review": "versions/2.0/D41B02/支承复核.json",
+        "orientation_review": "new-factory-layout-pending",
+        "status": "05版：已删除顶部加强筋及筒身三道加强环，待视觉确认",
+        "foundation": "versions/2.0/D41B02/foundation/D41B02/model_data.js"
+      },
+      "user_skip_record": null
+    },
+    "F41B01": {
+      "category": "本体及基础有图纸",
+      "basis": "本体有适用设备图，基础或支架有对应图纸；尺寸差异、局部细节及安装待核事项仍见整改记录。",
+      "equipment_sources": [
+        "equipment-library/equipment-drawings/偏钛酸缓冲槽(F4101A-B1～4).dxf"
+      ],
+      "revision_record": {
+        "version": "2.0-F41B01-02",
+        "equipment": "versions/2.0/F41B01/models/model_data.js",
+        "placements": "versions/2.0/F41B01/安装表.json",
+        "support_review": "versions/2.0/F41B01/支承复核.json",
+        "orientation_review": "new-factory-layout-pending",
+        "status": "顶部外部结构修正，待用户确认",
+        "foundation": "versions/2.0/F41B01/foundation/F41B01/model_data.js"
+      },
+      "user_skip_record": null
+    },
+    "F41B02": {
+      "category": "本体及基础有图纸",
+      "basis": "本体有适用设备图，基础或支架有对应图纸；尺寸差异、局部细节及安装待核事项仍见整改记录。",
+      "equipment_sources": [
+        "equipment-library/equipment-drawings/钛液事故槽(F41B02)稀碱配置槽(F41B05)稀碱储槽(F41B06).dxf"
+      ],
+      "revision_record": {
+        "version": "2.0-F41B02-02",
+        "equipment": "versions/2.0/F41B02/models/model_data.js",
+        "placements": "versions/2.0/F41B02/安装表.json",
+        "support_review": "versions/2.0/F41B02/支承复核.json",
+        "orientation_review": "new-factory-layout-pending",
+        "status": "逐类结构修正，待用户确认",
+        "foundation": "versions/2.0/F41B02/foundation/F41B02/model_data.js"
+      },
+      "user_skip_record": null
+    },
+    "F41B03": {
+      "category": "本体资料有限·基础有图",
+      "basis": "基础或钢架有图纸依据；本体主要依据局部视图、示图或台账，缺完整厂家总图，部分形状和尺寸为近似表达。",
+      "equipment_sources": [],
+      "revision_record": {
+        "version": "2.0-F41B03-01",
+        "equipment": "versions/2.0/F41B03/models/model_data.js",
+        "foundation": "versions/2.0/F41B03/foundation/model_data.js",
+        "placements": "versions/2.0/F41B03/安装表.json",
+        "support_review": "versions/2.0/F41B03/支承差异.json",
+        "status": "直筒段表达/四耳孔修正，撤销无依据端圈；四墩无搭接，过渡件/承托EL待核"
+      },
+      "user_skip_record": "data/用户确认略过.json"
+    },
+    "F41B04": {
+      "category": "本体资料有限·基础有图",
+      "basis": "基础或钢架有图纸依据；本体主要依据局部视图、示图或台账，缺完整厂家总图，部分形状和尺寸为近似表达。",
+      "equipment_sources": [],
+      "revision_record": {
+        "version": "2.0-F41B04-01",
+        "equipment": "versions/2.0/F41B04/models/model_data.js",
+        "foundation": "versions/2.0/F41B04/foundation/model_data.js",
+        "foundation_single": "versions/2.0/F41B04/foundation/model_data.js",
+        "placements": "versions/2.0/F41B04/安装表.json",
+        "support_placements": "versions/2.0/F41B04/基础安装表.json",
+        "support_review": "versions/2.0/F41B04/支承复核.json",
+        "status": "原筒体15100保持，筒底修正300并补圆基础；总高、底锚固和塔架方位待核"
+      },
+      "user_skip_record": "data/用户确认略过.json"
+    },
+    "F41B05": {
+      "category": "本体有图纸·支承待核",
+      "basis": "本体有适用图纸；基础、承托或安装配套资料不完整，现有模型不代表支承关系已确认。",
+      "equipment_sources": [
+        "equipment-library/equipment-drawings/钛液事故槽(F41B02)稀碱配置槽(F41B05)稀碱储槽(F41B06).dxf"
+      ],
+      "revision_record": {
+        "version": "2.0-F41B05-02",
+        "equipment": "versions/2.0/F41B05/models/model_data.js",
+        "placements": "versions/2.0/F41B05/安装表.json",
+        "support_review": "versions/2.0/F41B05/支承复核.json",
+        "orientation_review": "new-factory-layout-pending",
+        "status": "逐类结构修正，待用户确认"
+      },
+      "user_skip_record": null
+    },
+    "F41B06": {
+      "category": "本体有图纸·支承待核",
+      "basis": "本体有适用图纸；基础、承托或安装配套资料不完整，现有模型不代表支承关系已确认。",
+      "equipment_sources": [
+        "equipment-library/equipment-drawings/钛液事故槽(F41B02)稀碱配置槽(F41B05)稀碱储槽(F41B06).dxf"
+      ],
+      "revision_record": {
+        "version": "2.0-F41B06-02",
+        "equipment": "versions/2.0/F41B06/models/model_data.js",
+        "placements": "versions/2.0/F41B06/安装表.json",
+        "support_review": "versions/2.0/F41B06/支承复核.json",
+        "orientation_review": "new-factory-layout-pending",
+        "status": "逐类结构修正，待用户确认"
+      },
+      "user_skip_record": null
+    },
+    "F41B07": {
+      "category": "示意模型·资料不足",
+      "basis": "缺完整适用设备或安装图，外形与尺寸仅作示意；按用户要求保留并略过。",
+      "equipment_sources": [],
+      "revision_record": {},
+      "user_skip_record": "data/用户确认略过.json"
+    },
+    "F41B08": {
+      "category": "示意模型·资料不足",
+      "basis": "缺完整适用设备或安装图，外形与尺寸仅作示意；按用户要求保留并略过。",
+      "equipment_sources": [],
+      "revision_record": {},
+      "user_skip_record": "data/用户确认略过.json"
+    },
+    "L41B01": {
+      "category": "本体有图纸·支承待核",
+      "basis": "本体有适用图纸；基础、承托或安装配套资料不完整，现有模型不代表支承关系已确认。",
+      "equipment_sources": [
+        "equipment-library/equipment-drawings/水解过滤器.dxf"
+      ],
+      "revision_record": {
+        "version": "2.0-L41B01-01",
+        "equipment": "versions/2.0/L41B01/models/model_data.js",
+        "placements": "versions/2.0/L41B01/安装表.json",
+        "support_review": "versions/2.0/L41B01/支承待核.json",
+        "status": "6台本体/三耳更新，A/C/E源镜像纠正；保留暂用位置，承托结构/EL与新管口方位待核"
+      },
+      "user_skip_record": null
+    },
+    "L41B02": {
+      "category": "本体资料有限·基础有图",
+      "basis": "基础或钢架有图纸依据；本体主要依据局部视图、示图或台账，缺完整厂家总图，部分形状和尺寸为近似表达。",
+      "equipment_sources": [],
+      "revision_record": {
+        "version": "2.0-L41B02-02",
+        "equipment": "versions/2.0/L41B02/models/model_data.js",
+        "foundation": "versions/2.0/L41B02/foundation/model_data.js",
+        "placements": "versions/2.0/L41B02/安装表.json",
+        "support_review": "versions/2.0/L41B02/支承复核.json",
+        "status": "六侧口曲面贯通；塔架03节点重做"
+      },
+      "user_skip_record": "data/用户确认略过.json"
+    },
+    "L41B03": {
+      "category": "本体资料有限·基础有图",
+      "basis": "基础或钢架有图纸依据；本体主要依据局部视图、示图或台账，缺完整厂家总图，部分形状和尺寸为近似表达。",
+      "equipment_sources": [],
+      "revision_record": {
+        "version": "2.0-L41B03-01",
+        "equipment": "versions/2.0/L41B03/models/model_data.js",
+        "foundation": "versions/2.0/L41B03/steel-support/model_data.js",
+        "placements": "versions/2.0/L41B03/安装表.json",
+        "support_review": "versions/2.0/L41B03/支承复核.json",
+        "status": "台账主尺寸、示图比例修正；本体不含旧框架；原钢支架保留，绝对定位待核"
+      },
+      "user_skip_record": "data/用户确认略过.json"
+    },
+    "L41B04": {
+      "category": "示意模型·资料不足",
+      "basis": "缺完整适用设备或安装图，外形与尺寸仅作示意；按用户要求保留并略过。",
+      "equipment_sources": [],
+      "revision_record": {},
+      "user_skip_record": "data/用户确认略过.json"
+    },
+    "L41B05": {
+      "category": "本体有图纸·支承待核",
+      "basis": "本体有适用图纸；基础、承托或安装配套资料不完整，现有模型不代表支承关系已确认。",
+      "equipment_sources": [
+        "equipment-library/equipment-drawings/水解蒸汽分汽缸(L41B05).dxf",
+        "equipment-library/equipment-drawings/水解蒸汽分汽缸(L41B05).pdf"
+      ],
+      "revision_record": {
+        "version": "2.0-L41B05-02",
+        "equipment": "versions/2.0/L41B05/models/model_data.js",
+        "placements": "versions/2.0/L41B05/安装表.json",
+        "support_review": "versions/2.0/L41B05/支承复核.json",
+        "orientation_review": "new-factory-layout-pending",
+        "status": "02版：11接口筒壁贯通修正，待视觉确认",
+        "foundation": "versions/2.0/L41B05/foundation/L41B05/model_data.js"
+      },
+      "user_skip_record": null
+    },
+    "P41A08": {
+      "category": "示意模型·资料不足",
+      "basis": "缺完整适用设备或安装图，外形与尺寸仅作示意；按用户要求保留并略过。",
+      "equipment_sources": [],
+      "revision_record": {},
+      "user_skip_record": "data/用户确认略过.json"
+    },
+    "P41B01": {
+      "category": "示意模型·资料不足",
+      "basis": "缺完整适用设备或安装图，外形与尺寸仅作示意；按用户要求保留并略过。",
+      "equipment_sources": [],
+      "revision_record": {},
+      "user_skip_record": "data/用户确认略过.json"
+    },
+    "P41B02": {
+      "category": "示意模型·资料不足",
+      "basis": "缺完整适用设备或安装图，外形与尺寸仅作示意；按用户要求保留并略过。",
+      "equipment_sources": [],
+      "revision_record": {},
+      "user_skip_record": "data/用户确认略过.json"
+    },
+    "P41B03": {
+      "category": "示意模型·资料不足",
+      "basis": "缺完整适用设备或安装图，外形与尺寸仅作示意；按用户要求保留并略过。",
+      "equipment_sources": [],
+      "revision_record": {},
+      "user_skip_record": "data/用户确认略过.json"
+    },
+    "P41B04": {
+      "category": "示意模型·资料不足",
+      "basis": "缺完整适用设备或安装图，外形与尺寸仅作示意；按用户要求保留并略过。",
+      "equipment_sources": [],
+      "revision_record": {},
+      "user_skip_record": "data/用户确认略过.json"
+    },
+    "P41B05": {
+      "category": "示意模型·资料不足",
+      "basis": "缺完整适用设备或安装图，外形与尺寸仅作示意；按用户要求保留并略过。",
+      "equipment_sources": [],
+      "revision_record": {},
+      "user_skip_record": "data/用户确认略过.json"
+    },
+    "P41B06": {
+      "category": "示意模型·资料不足",
+      "basis": "缺完整适用设备或安装图，外形与尺寸仅作示意；按用户要求保留并略过。",
+      "equipment_sources": [],
+      "revision_record": {},
+      "user_skip_record": "data/用户确认略过.json"
+    },
+    "P41B07": {
+      "category": "示意模型·资料不足",
+      "basis": "缺完整适用设备或安装图，外形与尺寸仅作示意；按用户要求保留并略过。",
+      "equipment_sources": [],
+      "revision_record": {},
+      "user_skip_record": "data/用户确认略过.json"
+    },
+    "P41B08": {
+      "category": "示意模型·资料不足",
+      "basis": "缺完整适用设备或安装图，外形与尺寸仅作示意；按用户要求保留并略过。",
+      "equipment_sources": [],
+      "revision_record": {},
+      "user_skip_record": "data/用户确认略过.json"
+    },
+    "P41B09": {
+      "category": "示意模型·资料不足",
+      "basis": "缺完整适用设备或安装图，外形与尺寸仅作示意；按用户要求保留并略过。",
+      "equipment_sources": [],
+      "revision_record": {},
+      "user_skip_record": "data/用户确认略过.json"
+    },
+    "P41B10": {
+      "category": "示意模型·资料不足",
+      "basis": "缺完整适用设备或安装图，外形与尺寸仅作示意；按用户要求保留并略过。",
+      "equipment_sources": [],
+      "revision_record": {},
+      "user_skip_record": "data/用户确认略过.json"
+    },
+    "P41B11": {
+      "category": "示意模型·资料不足",
+      "basis": "缺完整适用设备或安装图，外形与尺寸仅作示意；按用户要求保留并略过。",
+      "equipment_sources": [],
+      "revision_record": {},
+      "user_skip_record": "data/用户确认略过.json"
+    },
+    "V41B01": {
+      "category": "示意模型·资料不足",
+      "basis": "缺完整适用设备或安装图，外形与尺寸仅作示意；按用户要求保留并略过。",
+      "equipment_sources": [],
+      "revision_record": {},
+      "user_skip_record": "data/用户确认略过.json"
+    },
+    "V41B02": {
+      "category": "示意模型·资料不足",
+      "basis": "缺完整适用设备或安装图，外形与尺寸仅作示意；按用户要求保留并略过。",
+      "equipment_sources": [],
+      "revision_record": {},
+      "user_skip_record": "data/用户确认略过.json"
+    },
+    "V41B03": {
+      "category": "示意模型·资料不足",
+      "basis": "缺完整适用设备或安装图，外形与尺寸仅作示意；按用户要求保留并略过。",
+      "equipment_sources": [],
+      "revision_record": {},
+      "user_skip_record": "data/用户确认略过.json"
+    },
+    "V41B04": {
+      "category": "示意模型·资料不足",
+      "basis": "缺完整适用设备或安装图，外形与尺寸仅作示意；按用户要求保留并略过。",
+      "equipment_sources": [],
+      "revision_record": {},
+      "user_skip_record": "data/用户确认略过.json"
+    }
+  }
+}

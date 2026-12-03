@@ -1,0 +1,15 @@
+{
+  "changed_existing_parts": [
+    "FLOOR-EL123",
+    "ROOF"
+  ],
+  "new_parts": [
+    "ROOFOPEN-729-CURB",
+    "ROOFOPEN-72B-CURB",
+    "ROOFOPEN-805-CURB"
+  ],
+  "roof_holes": 3,
+  "slab_top_bottom_open": true,
+  "other_building_parts_unchanged": true,
+  "pending": "北侧孔屋面盖板构造详图待核；不推造盖板。"
+}

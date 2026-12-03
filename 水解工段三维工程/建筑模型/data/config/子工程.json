@@ -1,0 +1,10 @@
+{
+  "kind": "building",
+  "version": "当前",
+  "model": "models/model_data.js",
+  "style": "viewer/building_style.js",
+  "measure": "viewer/building_measure.js",
+  "name": "建筑模型",
+  "schema": 1,
+  "full_interface": true
+}

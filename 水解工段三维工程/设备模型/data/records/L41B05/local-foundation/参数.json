@@ -1,0 +1,6 @@
+{
+  "name": "分汽缸局部组合基础",
+  "basis": "沿用当前库内基础网格；原始参数文件缺失，未推造尺寸",
+  "source": "equipment-library/versions/2.0/L41B05/local-foundation/model_data.js",
+  "pending": "安装孔位及设备支承配合待核"
+}

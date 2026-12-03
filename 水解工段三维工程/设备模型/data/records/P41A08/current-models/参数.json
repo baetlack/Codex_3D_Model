@@ -1,0 +1,12 @@
+{
+  "type": "P41A08",
+  "color": "#a5b9c3",
+  "source": "equipment-library/versions/2.0/current-models/P41A08/model_data.js",
+  "policy": "当前发布网格；尺寸及安装待核事项见设备原记录",
+  "parts": 124,
+  "export_units": {
+    "OBJ": "m,Z-up",
+    "GLB": "m,Y-up"
+  },
+  "published": "2026-11-28"
+}

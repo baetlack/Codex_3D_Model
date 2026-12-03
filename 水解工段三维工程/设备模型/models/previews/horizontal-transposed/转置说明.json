@@ -1,0 +1,8 @@
+{
+  "source": "当前立式泵圆盘与左管段构造",
+  "uniform_scale": 0.95,
+  "pump_end_scale": 0.8,
+  "spacer_length_scale": 0.5,
+  "rotation": "绕Y轴-90度",
+  "policy": "等比转置预览；新增前进口暂示意，工程设备库与已确认模板未覆盖"
+}

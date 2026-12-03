@@ -1,0 +1,23 @@
+{
+  "drawing": "G30-25(2P) /1300A5013201",
+  "datum": "基础顶Z0；电机后端X0；泵轴Y0",
+  "dimensions_mm": {
+    "rear_to_inlet_face": 341.5,
+    "outlet_axis_to_inlet_face": 60,
+    "shaft_height": 101,
+    "outlet_top_height": 221,
+    "inlet_bore": 38,
+    "outlet_bore": 25,
+    "flange_outer": 115,
+    "flange_PCD": 85,
+    "flange_holes": "4×14",
+    "base_holes": "4×14，间距290×159"
+  },
+  "unresolved": [
+    "216/86横向外形关系与侧接线盒按视图待核",
+    "92、安装底座孔相对原点按视图近似；孔距严格保留",
+    "未标泵壳曲面/电机尺寸/法兰厚度按图比例示意",
+    "基础540min×402min、地上50及锚栓另属安装参考，本独立本体未建土建",
+    "不指定本图对工程泵位号的适用性"
+  ]
+}

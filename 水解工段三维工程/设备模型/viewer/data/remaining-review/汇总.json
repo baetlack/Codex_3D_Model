@@ -1,0 +1,1761 @@
+{
+  "classes": 22,
+  "items": 44,
+  "rows": [
+    {
+      "class": "F41B04",
+      "scope": "原资料指纹、现有网格、目录规格、原复核问题复查；不是完整厂家结构验收",
+      "status": "资料不足，保留现状及待核项",
+      "sources": [
+        {
+          "path": "水解桥架工程/data/drawings/foundations/水解设备基础图_增补烟囱及洗涤塔钢塔架.dxf",
+          "exists": true,
+          "hash_matches": true
+        }
+      ],
+      "geometry": {
+        "source": "equipment-library/versions/2.0/F41B04/models/model_data.js",
+        "sha256": "6f4fd24f50aa02f78dcfe91cb26aa2099e15a19fe3dbcd1441f8d268554f70ea",
+        "parts": 1,
+        "bounds_mm": [
+          1000.0,
+          1000.0,
+          15100.0
+        ],
+        "mesh_errors": [],
+        "components": [
+          "本体_烟囱直筒"
+        ]
+      },
+      "catalog_specs": [
+        {
+          "id": "F41B04",
+          "spec": "直径∅1000，高H=17000"
+        }
+      ],
+      "pending": [
+        "当前直筒外径1000/显示高15100保留；新背立面实量15098.60圆整为15100，台账17000及旧侧视11000差异未解决。",
+        "新版钢架平面圆直径约1099.76，与台账及立面1000不同，不能据此放大原筒体。",
+        "原壁厚16为显示值；现无制造总图/底部锚固详图，不补造底法兰、地脚孔或未画出的侧口。",
+        "圆基础和钢塔架源几何均保持，200mm螺栓露头沿用原展示口径；锚栓没有已确认的设备连接板。",
+        "筒底基准与基础顶的相对300mm可确认，不等于整机高度和锚固验收；钢架绝对方位未核，不加入厂房总装。"
+      ],
+      "geometry_changed": false,
+      "installation_changed": false
+    },
+    {
+      "class": "F41B07",
+      "scope": "原资料指纹、现有网格、目录规格、原复核问题复查；不是完整厂家结构验收",
+      "status": "资料不足，保留现状及待核项",
+      "sources": [
+        {
+          "path": "equipment-library/schematic/drawings/水解设备模型示图_更新20261105.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "水解桥架工程/data/drawings/foundations/水解设备基础图.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/3.水解工段设备布置图+2026.5.21.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/2.水解水洗设备一览表 2026.5.21.xls",
+          "exists": true,
+          "hash_matches": true
+        }
+      ],
+      "geometry": {
+        "source": "equipment-library/schematic/models/F41B07/model_data.js",
+        "sha256": "7cd9978ac10dbfbff00159c4e72326cdac3e97c88fccd46ac1ca5c1d1c50f625",
+        "parts": 5,
+        "bounds_mm": [
+          1700.0,
+          1700.0,
+          2100.0
+        ],
+        "mesh_errors": [],
+        "components": [
+          "土建_坑底",
+          "土建_纵向坑壁",
+          "土建_纵向坑壁",
+          "土建_横向坑壁",
+          "土建_横向坑壁"
+        ]
+      },
+      "catalog_specs": [
+        {
+          "id": "F41B07A",
+          "spec": "V=1500X1500X2000=4.5m3(地下池）"
+        },
+        {
+          "id": "F41B07B",
+          "spec": "V=1500X1500X2000=4.5m3(地下池）"
+        }
+      ],
+      "pending": [
+        "原俯视3564内框1500、外框1700；底厚100为显示值",
+        "坑口Z0、向下2000；地坑顶口与建筑地坪开口界面需配合，未改建筑",
+        "排水、爬梯、盖板及立式泵入坑深度无详图，不补造"
+      ],
+      "geometry_changed": false,
+      "installation_changed": false
+    },
+    {
+      "class": "F41B08",
+      "scope": "原资料指纹、现有网格、目录规格、原复核问题复查；不是完整厂家结构验收",
+      "status": "资料不足，保留现状及待核项",
+      "sources": [
+        {
+          "path": "equipment-library/schematic/drawings/水解设备模型示图_更新20261105.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "水解桥架工程/data/drawings/foundations/水解设备基础图.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/3.水解工段设备布置图+2026.5.21.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/2.水解水洗设备一览表 2026.5.21.xls",
+          "exists": true,
+          "hash_matches": true
+        }
+      ],
+      "geometry": {
+        "source": "equipment-library/schematic/models/F41B08/model_data.js",
+        "sha256": "5788212d935f67e10408f73c512c435e29064a7481b4b3596705e30eb8dc3dfa",
+        "parts": 1,
+        "bounds_mm": [
+          1000.0,
+          1000.0,
+          1000.0
+        ],
+        "mesh_errors": [],
+        "components": [
+          "本体_直筒段"
+        ]
+      },
+      "catalog_specs": [
+        {
+          "id": "F41B08",
+          "spec": "V=∅1000x1000，V=0.785m3"
+        }
+      ],
+      "pending": [
+        "不因其他槽罐更新而增设搅拌、接口或支腿",
+        "仅有台账/俯视353F，真实进出水口和安装详图待补"
+      ],
+      "geometry_changed": false,
+      "installation_changed": false
+    },
+    {
+      "class": "L41B02",
+      "scope": "原资料指纹、现有网格、目录规格、原复核问题复查；不是完整厂家结构验收",
+      "status": "资料不足，保留现状及待核项",
+      "sources": [
+        {
+          "path": "equipment-library/schematic/drawings/水解设备模型示图_更新20261105.dxf",
+          "exists": true,
+          "hash_matches": true
+        }
+      ],
+      "geometry": {
+        "source": "equipment-library/versions/2.0/L41B02/models/model_data.js",
+        "sha256": "a45a761c5cb9bbd673909363eeb31138f618a11e1abea4a17b2d0fc8fbd7e843",
+        "parts": 20,
+        "bounds_mm": [
+          2743.8,
+          2600.0,
+          10300.0
+        ],
+        "mesh_errors": [],
+        "components": [
+          "本体_封底及R50转角",
+          "本体_塔身OD2200",
+          "本体_塔顶锥段",
+          "接口_顶部接管",
+          "接口_顶部法兰OD955",
+          "支撑_底部立边示意",
+          "支撑_底部过渡示意",
+          "支撑_底锚圈12孔",
+          "接口_西侧低口_接管",
+          "接口_西侧低口_法兰",
+          "接口_北侧大口_接管",
+          "接口_北侧大口_法兰",
+          "接口_南侧下口_接管",
+          "接口_南侧下口_法兰",
+          "接口_南侧中下_接管",
+          "接口_南侧中下_法兰",
+          "接口_南侧中上_接管",
+          "接口_南侧中上_法兰",
+          "接口_南侧上口_接管",
+          "接口_南侧上口_法兰"
+        ]
+      },
+      "catalog_specs": [
+        {
+          "id": "L41B02",
+          "spec": "直径∅2200，高H=10300"
+        }
+      ],
+      "pending": [
+        "仅原示图及专用基础/塔架图，未获本类制造总图；CAD量测不等于标注制造尺寸。",
+        "侧/俯顶法兰955/1182.5、底锚圈2600/2750有差异；本轮外形统一采用侧视，工艺方位待核。",
+        "壁厚18、法兰厚20、螺栓孔Ø30为显示值；底部立边的环向连续表达待详图，不当作制造确认。",
+        "不展开内部喷淋、喷淋锥线、除雾件及伸入/伸出本体的工艺管线。",
+        "基础楼面23.000、基顶23.300及塔架顶31.300为相对组合依据；厂房绝对X/Y仍未知，不沿用旧文字插点作中心，不加入总装。"
+      ],
+      "geometry_changed": false,
+      "installation_changed": false
+    },
+    {
+      "class": "L41B03",
+      "scope": "原资料指纹、现有网格、目录规格、原复核问题复查；不是完整厂家结构验收",
+      "status": "资料不足，保留现状及待核项",
+      "sources": [
+        {
+          "path": "equipment-library/schematic/drawings/水解设备模型示图_更新20261105.dxf",
+          "exists": true,
+          "hash_matches": true
+        }
+      ],
+      "geometry": {
+        "source": "equipment-library/versions/2.0/L41B03/models/model_data.js",
+        "sha256": "954e72536f2815e7f070da13d50758e6f08547ddc7ebd390c6eee1c6dc02623d",
+        "parts": 23,
+        "bounds_mm": [
+          2138.5980000000627,
+          2138.5980000000627,
+          3211.5645183238685
+        ],
+        "mesh_errors": [],
+        "components": [
+          "本体_下锥段",
+          "本体_直筒",
+          "本体_椭圆封头",
+          "接口_顶部接管",
+          "接口_顶部法兰",
+          "接口_东侧下口接管",
+          "接口_东侧下口法兰",
+          "接口_北侧偏东接管",
+          "接口_北侧偏东法兰",
+          "接口_锥底排口接管",
+          "接口_锥底排口法兰",
+          "托耳_1底板",
+          "托耳_1筋板-1",
+          "托耳_1筋板+1",
+          "托耳_2底板",
+          "托耳_2筋板-1",
+          "托耳_2筋板+1",
+          "托耳_3底板",
+          "托耳_3筋板-1",
+          "托耳_3筋板+1",
+          "托耳_4底板",
+          "托耳_4筋板-1",
+          "托耳_4筋板+1"
+        ]
+      },
+      "catalog_specs": [
+        {
+          "id": "L41B03",
+          "spec": "直径ø1800，高H=3100"
+        }
+      ],
+      "pending": [
+        "原示图无本体尺寸标注，图面量测不作制造尺寸",
+        "原图Ø2000/锥尖至顶约4168与台账Ø1800×3100差异保留",
+        "原设备示图框架高3000，专用基础图高2000；两者不得同时作为安装支承",
+        "接口/托耳的未标尺寸按示图比例表达；法兰厚、壁厚、筋板厚仍为显示值",
+        "钢架GZ1/GL1截面仍示意；仅验证模型承托与开口关系",
+        "绝对X/Y和工艺方位待核，不以文字插点放入总装；不新增孔/支腿或内部除雾叶片"
+      ],
+      "geometry_changed": false,
+      "installation_changed": false
+    },
+    {
+      "class": "L41B04",
+      "scope": "原资料指纹、现有网格、目录规格、原复核问题复查；不是完整厂家结构验收",
+      "status": "资料不足，保留现状及待核项",
+      "sources": [
+        {
+          "path": "equipment-library/schematic/drawings/水解设备模型示图_更新20261105.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "水解桥架工程/data/drawings/foundations/水解设备基础图.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/3.水解工段设备布置图+2026.5.21.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/2.水解水洗设备一览表 2026.5.21.xls",
+          "exists": true,
+          "hash_matches": true
+        }
+      ],
+      "geometry": {
+        "source": "equipment-library/schematic/models/L41B04/model_data.js",
+        "sha256": "621e37363fac338b3f48b2f99cd8e3c2dce6f77c73acf4df69643a5b59bfff1d",
+        "parts": 11,
+        "bounds_mm": [
+          639.0,
+          5250.0,
+          1034.5
+        ],
+        "mesh_errors": [],
+        "components": [
+          "主管_直管段",
+          "主管_变径段",
+          "主管_短接管",
+          "法兰_首端法兰",
+          "法兰_变径连接法兰",
+          "法兰_末端法兰",
+          "附件_调节阀示意接颈",
+          "附件_调节阀示意法兰",
+          "附件_短接管附件接颈",
+          "附件_短接管附件法兰",
+          "附件_小接管"
+        ]
+      },
+      "catalog_specs": [
+        {
+          "id": "L41B04",
+          "spec": "处理量40t/h，出口压力0.5MPa饱和蒸汽"
+        }
+      ],
+      "pending": [
+        "原示图2F6D平面5250×639可追溯，未取得完整厂家立面/安装图",
+        "主管中心高、支座底面与MJ-b预埋板/3300中心距未闭合",
+        "原XYZ、90°旋转和原基础保持，不能把暂用EL112认定为已确认承托高"
+      ],
+      "geometry_changed": false,
+      "installation_changed": false
+    },
+    {
+      "class": "P41A08",
+      "scope": "原资料指纹、现有网格、目录规格、原复核问题复查；不是完整厂家结构验收",
+      "status": "资料不足，保留现状及待核项",
+      "sources": [
+        {
+          "path": "equipment-library/schematic/drawings/水解设备模型示图_更新20261105.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "水解桥架工程/data/drawings/foundations/水解设备基础图.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/3.水解工段设备布置图+2026.5.21.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/2.水解水洗设备一览表 2026.5.21.xls",
+          "exists": true,
+          "hash_matches": true
+        }
+      ],
+      "geometry": null,
+      "catalog_specs": [
+        {
+          "id": "P41A08",
+          "spec": "流量Q=120m3/h，扬程H=20m"
+        }
+      ],
+      "pending": [
+        "现外廓采用布置俯视，竖向高度/电机细节为比例值，不是厂家制造模型",
+        "流量扬程不能代替轴高、底脚和进口/出口尺寸",
+        "单台旋转/镜像与原安装点保持；缺设备图时不挪动基础或复制邻机支座",
+        "沿用P41B08型式仅作显示，不据此确认跨工段两台设备型号相同"
+      ],
+      "geometry_changed": false,
+      "installation_changed": false
+    },
+    {
+      "class": "P41B01",
+      "scope": "原资料指纹、现有网格、目录规格、原复核问题复查；不是完整厂家结构验收",
+      "status": "资料不足，保留现状及待核项",
+      "sources": [
+        {
+          "path": "equipment-library/schematic/drawings/水解设备模型示图_更新20261105.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "水解桥架工程/data/drawings/foundations/水解设备基础图.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/3.水解工段设备布置图+2026.5.21.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/2.水解水洗设备一览表 2026.5.21.xls",
+          "exists": true,
+          "hash_matches": true
+        }
+      ],
+      "geometry": {
+        "source": "水解桥架工程/models/models/设备基础_20261106/clean-models/P41B01/model_data.js",
+        "sha256": "7fde06611babafc4f5b7c5fa262c944524508a0d190429941e8d834bdc83ac9f",
+        "parts": 31,
+        "bounds_mm": [
+          2150.0,
+          595.5,
+          685.2
+        ],
+        "mesh_errors": [],
+        "components": [
+          "泵体_圆弧壳与轴向进液口",
+          "紧固件_进液口螺栓1",
+          "紧固件_进液口螺栓2",
+          "紧固件_进液口螺栓3",
+          "紧固件_进液口螺栓4",
+          "接口_偏置竖向出液管",
+          "接口_朝上出液法兰",
+          "连接座_泵壳连接环",
+          "连接座_短连接段",
+          "电机_连接法兰",
+          "电机_带筋机壳",
+          "电机_圆弧尾罩",
+          "电机_散热筋01",
+          "电机_散热筋02",
+          "电机_散热筋03",
+          "电机_散热筋04",
+          "电机_散热筋05",
+          "电机_散热筋06",
+          "电机_散热筋07",
+          "电机_散热筋08",
+          "电机_散热筋09",
+          "电机_散热筋10",
+          "电机_散热筋11",
+          "电机_散热筋12",
+          "电机_散热筋13",
+          "电机_散热筋14",
+          "电机_散热筋15",
+          "电机_散热筋16",
+          "电机_散热筋17",
+          "电机_散热筋18",
+          "电机_接线盒"
+        ]
+      },
+      "catalog_specs": [
+        {
+          "id": "P41B01C",
+          "spec": "流量Q=220m3/h，扬程H=36m"
+        },
+        {
+          "id": "P41B01F",
+          "spec": "流量Q=220m3/h，扬程H=36m"
+        },
+        {
+          "id": "P41B01A",
+          "spec": "流量Q=220m3/h，扬程H=36m"
+        },
+        {
+          "id": "P41B01E",
+          "spec": "流量Q=220m3/h，扬程H=36m"
+        },
+        {
+          "id": "P41B01B",
+          "spec": "流量Q=220m3/h，扬程H=36m"
+        },
+        {
+          "id": "P41B01D",
+          "spec": "流量Q=220m3/h，扬程H=36m"
+        }
+      ],
+      "pending": [
+        "现外廓采用布置俯视，竖向高度/电机细节为比例值，不是厂家制造模型",
+        "流量扬程不能代替轴高、底脚和进口/出口尺寸",
+        "单台旋转/镜像与原安装点保持；缺设备图时不挪动基础或复制邻机支座"
+      ],
+      "geometry_changed": false,
+      "installation_changed": false
+    },
+    {
+      "class": "P41B02",
+      "scope": "原资料指纹、现有网格、目录规格、原复核问题复查；不是完整厂家结构验收",
+      "status": "资料不足，保留现状及待核项",
+      "sources": [
+        {
+          "path": "equipment-library/schematic/drawings/水解设备模型示图_更新20261105.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "水解桥架工程/data/drawings/foundations/水解设备基础图.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/3.水解工段设备布置图+2026.5.21.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/2.水解水洗设备一览表 2026.5.21.xls",
+          "exists": true,
+          "hash_matches": true
+        }
+      ],
+      "geometry": {
+        "source": "水解桥架工程/models/models/设备基础_20261106/clean-models/P41B02/model_data.js",
+        "sha256": "3735bb43cc3909d40ee54fcbd7ec91951935866047a29748ee3d39213bea3677",
+        "parts": 31,
+        "bounds_mm": [
+          2025.0,
+          509.6,
+          598.0
+        ],
+        "mesh_errors": [],
+        "components": [
+          "泵体_圆弧壳与轴向进液口",
+          "紧固件_进液口螺栓1",
+          "紧固件_进液口螺栓2",
+          "紧固件_进液口螺栓3",
+          "紧固件_进液口螺栓4",
+          "接口_偏置竖向出液管",
+          "接口_朝上出液法兰",
+          "连接座_泵壳连接环",
+          "连接座_短连接段",
+          "电机_连接法兰",
+          "电机_带筋机壳",
+          "电机_圆弧尾罩",
+          "电机_散热筋01",
+          "电机_散热筋02",
+          "电机_散热筋03",
+          "电机_散热筋04",
+          "电机_散热筋05",
+          "电机_散热筋06",
+          "电机_散热筋07",
+          "电机_散热筋08",
+          "电机_散热筋09",
+          "电机_散热筋10",
+          "电机_散热筋11",
+          "电机_散热筋12",
+          "电机_散热筋13",
+          "电机_散热筋14",
+          "电机_散热筋15",
+          "电机_散热筋16",
+          "电机_散热筋17",
+          "电机_散热筋18",
+          "电机_接线盒"
+        ]
+      },
+      "catalog_specs": [
+        {
+          "id": "P41B02B4",
+          "spec": "后吸式离心泵，流量Q=120m3/h,扬程H=60m"
+        },
+        {
+          "id": "P41B02B3",
+          "spec": "后吸式离心泵，流量Q=120m3/h,扬程H=60m"
+        },
+        {
+          "id": "P41B02B2",
+          "spec": "后吸式离心泵，流量Q=120m3/h,扬程H=60m"
+        },
+        {
+          "id": "P41B02B1",
+          "spec": "后吸式离心泵，流量Q=120m3/h,扬程H=60m"
+        },
+        {
+          "id": "P41B02A4",
+          "spec": "后吸式离心泵，流量Q=120m3/h,扬程H=60m"
+        },
+        {
+          "id": "P41B02A3",
+          "spec": "后吸式离心泵，流量Q=120m3/h,扬程H=60m"
+        },
+        {
+          "id": "P41B02A2",
+          "spec": "后吸式离心泵，流量Q=120m3/h,扬程H=60m"
+        },
+        {
+          "id": "P41B02A1",
+          "spec": "后吸式离心泵，流量Q=120m3/h,扬程H=60m"
+        }
+      ],
+      "pending": [
+        "现外廓采用布置俯视，竖向高度/电机细节为比例值，不是厂家制造模型",
+        "流量扬程不能代替轴高、底脚和进口/出口尺寸",
+        "单台旋转/镜像与原安装点保持；缺设备图时不挪动基础或复制邻机支座"
+      ],
+      "geometry_changed": false,
+      "installation_changed": false
+    },
+    {
+      "class": "P41B03",
+      "scope": "原资料指纹、现有网格、目录规格、原复核问题复查；不是完整厂家结构验收",
+      "status": "资料不足，保留现状及待核项",
+      "sources": [
+        {
+          "path": "equipment-library/schematic/drawings/水解设备模型示图_更新20261105.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "水解桥架工程/data/drawings/foundations/水解设备基础图.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/3.水解工段设备布置图+2026.5.21.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/2.水解水洗设备一览表 2026.5.21.xls",
+          "exists": true,
+          "hash_matches": true
+        }
+      ],
+      "geometry": {
+        "source": "equipment-library/schematic/models/P41B03/model_data.js",
+        "sha256": "e8c0103fd399206951b2f80edf6a550e61858dee2edbf736105f208d24a405a7",
+        "parts": 33,
+        "bounds_mm": [
+          1480.0,
+          520.0,
+          624.0
+        ],
+        "mesh_errors": [],
+        "components": [
+          "泵体_圆弧壳与轴向进液口",
+          "紧固件_进液口螺栓1",
+          "紧固件_进液口螺栓2",
+          "紧固件_进液口螺栓3",
+          "紧固件_进液口螺栓4",
+          "接口_偏置竖向出液管",
+          "接口_朝上出液法兰",
+          "连接座_泵壳连接环",
+          "连接座_短连接段",
+          "电机_连接法兰",
+          "电机_带筋机壳",
+          "电机_圆弧尾罩",
+          "电机_散热筋01",
+          "电机_散热筋02",
+          "电机_散热筋03",
+          "电机_散热筋04",
+          "电机_散热筋05",
+          "电机_散热筋06",
+          "电机_散热筋07",
+          "电机_散热筋08",
+          "电机_散热筋09",
+          "电机_散热筋10",
+          "电机_散热筋11",
+          "电机_散热筋12",
+          "电机_散热筋13",
+          "电机_散热筋14",
+          "电机_散热筋15",
+          "电机_散热筋16",
+          "电机_散热筋17",
+          "电机_散热筋18",
+          "电机_接线盒",
+          "支脚_电机底脚",
+          "支脚_电机底脚"
+        ]
+      },
+      "catalog_specs": [
+        {
+          "id": "P41B03",
+          "spec": "流量Q=50m3/h,扬程H=33m"
+        }
+      ],
+      "pending": [
+        "现外廓采用布置俯视，竖向高度/电机细节为比例值，不是厂家制造模型",
+        "流量扬程不能代替轴高、底脚和进口/出口尺寸",
+        "单台旋转/镜像与原安装点保持；缺设备图时不挪动基础或复制邻机支座"
+      ],
+      "geometry_changed": false,
+      "installation_changed": false
+    },
+    {
+      "class": "P41B04",
+      "scope": "原资料指纹、现有网格、目录规格、原复核问题复查；不是完整厂家结构验收",
+      "status": "资料不足，保留现状及待核项",
+      "sources": [
+        {
+          "path": "equipment-library/schematic/drawings/水解设备模型示图_更新20261105.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "水解桥架工程/data/drawings/foundations/水解设备基础图.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/3.水解工段设备布置图+2026.5.21.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/2.水解水洗设备一览表 2026.5.21.xls",
+          "exists": true,
+          "hash_matches": true
+        }
+      ],
+      "geometry": {
+        "source": "equipment-library/schematic/models/P41B04/model_data.js",
+        "sha256": "3ed1bf78cc36dc8dbfc16e61d344eaa85bdc07eb039d0afb44d29bc369ab7f74",
+        "parts": 33,
+        "bounds_mm": [
+          459.81,
+          300.0,
+          360.0
+        ],
+        "mesh_errors": [],
+        "components": [
+          "泵体_圆弧壳与轴向进液口",
+          "紧固件_进液口螺栓1",
+          "紧固件_进液口螺栓2",
+          "紧固件_进液口螺栓3",
+          "紧固件_进液口螺栓4",
+          "接口_偏置竖向出液管",
+          "接口_朝上出液法兰",
+          "连接座_泵壳连接环",
+          "连接座_短连接段",
+          "电机_连接法兰",
+          "电机_带筋机壳",
+          "电机_圆弧尾罩",
+          "电机_散热筋01",
+          "电机_散热筋02",
+          "电机_散热筋03",
+          "电机_散热筋04",
+          "电机_散热筋05",
+          "电机_散热筋06",
+          "电机_散热筋07",
+          "电机_散热筋08",
+          "电机_散热筋09",
+          "电机_散热筋10",
+          "电机_散热筋11",
+          "电机_散热筋12",
+          "电机_散热筋13",
+          "电机_散热筋14",
+          "电机_散热筋15",
+          "电机_散热筋16",
+          "电机_散热筋17",
+          "电机_散热筋18",
+          "电机_接线盒",
+          "支脚_电机底脚",
+          "支脚_电机底脚"
+        ]
+      },
+      "catalog_specs": [
+        {
+          "id": "P41B04",
+          "spec": "管道泵，Q=120m3/h,H=40m"
+        }
+      ],
+      "pending": [
+        "Q120/H40及管道泵台账不足以确定卧式/立式和本体尺寸",
+        "平面459.81×300为安装符号，现高度360仅比例显示",
+        "主管中心高、进出口方向和支座待核；原基础与位置不移动"
+      ],
+      "geometry_changed": false,
+      "installation_changed": false
+    },
+    {
+      "class": "P41B05",
+      "scope": "原资料指纹、现有网格、目录规格、原复核问题复查；不是完整厂家结构验收",
+      "status": "资料不足，保留现状及待核项",
+      "sources": [
+        {
+          "path": "equipment-library/schematic/drawings/水解设备模型示图_更新20261105.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "水解桥架工程/data/drawings/foundations/水解设备基础图.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/3.水解工段设备布置图+2026.5.21.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/2.水解水洗设备一览表 2026.5.21.xls",
+          "exists": true,
+          "hash_matches": true
+        }
+      ],
+      "geometry": {
+        "source": "equipment-library/schematic/models/P41B05/model_data.js",
+        "sha256": "e8c0103fd399206951b2f80edf6a550e61858dee2edbf736105f208d24a405a7",
+        "parts": 33,
+        "bounds_mm": [
+          1480.0,
+          520.0,
+          624.0
+        ],
+        "mesh_errors": [],
+        "components": [
+          "泵体_圆弧壳与轴向进液口",
+          "紧固件_进液口螺栓1",
+          "紧固件_进液口螺栓2",
+          "紧固件_进液口螺栓3",
+          "紧固件_进液口螺栓4",
+          "接口_偏置竖向出液管",
+          "接口_朝上出液法兰",
+          "连接座_泵壳连接环",
+          "连接座_短连接段",
+          "电机_连接法兰",
+          "电机_带筋机壳",
+          "电机_圆弧尾罩",
+          "电机_散热筋01",
+          "电机_散热筋02",
+          "电机_散热筋03",
+          "电机_散热筋04",
+          "电机_散热筋05",
+          "电机_散热筋06",
+          "电机_散热筋07",
+          "电机_散热筋08",
+          "电机_散热筋09",
+          "电机_散热筋10",
+          "电机_散热筋11",
+          "电机_散热筋12",
+          "电机_散热筋13",
+          "电机_散热筋14",
+          "电机_散热筋15",
+          "电机_散热筋16",
+          "电机_散热筋17",
+          "电机_散热筋18",
+          "电机_接线盒",
+          "支脚_电机底脚",
+          "支脚_电机底脚"
+        ]
+      },
+      "catalog_specs": [
+        {
+          "id": "P41B05",
+          "spec": "流量Q=10m3/h,扬程H=10m"
+        }
+      ],
+      "pending": [
+        "现外廓采用布置俯视，竖向高度/电机细节为比例值，不是厂家制造模型",
+        "流量扬程不能代替轴高、底脚和进口/出口尺寸",
+        "单台旋转/镜像与原安装点保持；缺设备图时不挪动基础或复制邻机支座"
+      ],
+      "geometry_changed": false,
+      "installation_changed": false
+    },
+    {
+      "class": "P41B06",
+      "scope": "原资料指纹、现有网格、目录规格、原复核问题复查；不是完整厂家结构验收",
+      "status": "资料不足，保留现状及待核项",
+      "sources": [
+        {
+          "path": "equipment-library/schematic/drawings/水解设备模型示图_更新20261105.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "水解桥架工程/data/drawings/foundations/水解设备基础图.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/3.水解工段设备布置图+2026.5.21.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/2.水解水洗设备一览表 2026.5.21.xls",
+          "exists": true,
+          "hash_matches": true
+        }
+      ],
+      "geometry": {
+        "source": "equipment-library/schematic/models/P41B06/model_data.js",
+        "sha256": "e8c0103fd399206951b2f80edf6a550e61858dee2edbf736105f208d24a405a7",
+        "parts": 33,
+        "bounds_mm": [
+          1480.0,
+          520.0,
+          624.0
+        ],
+        "mesh_errors": [],
+        "components": [
+          "泵体_圆弧壳与轴向进液口",
+          "紧固件_进液口螺栓1",
+          "紧固件_进液口螺栓2",
+          "紧固件_进液口螺栓3",
+          "紧固件_进液口螺栓4",
+          "接口_偏置竖向出液管",
+          "接口_朝上出液法兰",
+          "连接座_泵壳连接环",
+          "连接座_短连接段",
+          "电机_连接法兰",
+          "电机_带筋机壳",
+          "电机_圆弧尾罩",
+          "电机_散热筋01",
+          "电机_散热筋02",
+          "电机_散热筋03",
+          "电机_散热筋04",
+          "电机_散热筋05",
+          "电机_散热筋06",
+          "电机_散热筋07",
+          "电机_散热筋08",
+          "电机_散热筋09",
+          "电机_散热筋10",
+          "电机_散热筋11",
+          "电机_散热筋12",
+          "电机_散热筋13",
+          "电机_散热筋14",
+          "电机_散热筋15",
+          "电机_散热筋16",
+          "电机_散热筋17",
+          "电机_散热筋18",
+          "电机_接线盒",
+          "支脚_电机底脚",
+          "支脚_电机底脚"
+        ]
+      },
+      "catalog_specs": [
+        {
+          "id": "P41B06",
+          "spec": "流量Q=10m3/h,扬程H=33m"
+        }
+      ],
+      "pending": [
+        "现外廓采用布置俯视，竖向高度/电机细节为比例值，不是厂家制造模型",
+        "流量扬程不能代替轴高、底脚和进口/出口尺寸",
+        "单台旋转/镜像与原安装点保持；缺设备图时不挪动基础或复制邻机支座"
+      ],
+      "geometry_changed": false,
+      "installation_changed": false
+    },
+    {
+      "class": "P41B07",
+      "scope": "原资料指纹、现有网格、目录规格、原复核问题复查；不是完整厂家结构验收",
+      "status": "已知型式不符，未整改通过",
+      "sources": [
+        {
+          "path": "equipment-library/schematic/drawings/水解设备模型示图_更新20261105.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "水解桥架工程/data/drawings/foundations/水解设备基础图.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/3.水解工段设备布置图+2026.5.21.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/2.水解水洗设备一览表 2026.5.21.xls",
+          "exists": true,
+          "hash_matches": true
+        }
+      ],
+      "geometry": {
+        "source": "equipment-library/schematic/models/P41B07/model_data.js",
+        "sha256": "b8c2390f2becf04eeee18e9ea6a06918ed006bbe1cdb379a9e52f514dc96c270",
+        "parts": 33,
+        "bounds_mm": [
+          417.0,
+          208.33000000000004,
+          250.0
+        ],
+        "mesh_errors": [],
+        "components": [
+          "泵体_圆弧壳与轴向进液口",
+          "紧固件_进液口螺栓1",
+          "紧固件_进液口螺栓2",
+          "紧固件_进液口螺栓3",
+          "紧固件_进液口螺栓4",
+          "接口_偏置竖向出液管",
+          "接口_朝上出液法兰",
+          "连接座_泵壳连接环",
+          "连接座_短连接段",
+          "电机_连接法兰",
+          "电机_带筋机壳",
+          "电机_圆弧尾罩",
+          "电机_散热筋01",
+          "电机_散热筋02",
+          "电机_散热筋03",
+          "电机_散热筋04",
+          "电机_散热筋05",
+          "电机_散热筋06",
+          "电机_散热筋07",
+          "电机_散热筋08",
+          "电机_散热筋09",
+          "电机_散热筋10",
+          "电机_散热筋11",
+          "电机_散热筋12",
+          "电机_散热筋13",
+          "电机_散热筋14",
+          "电机_散热筋15",
+          "电机_散热筋16",
+          "电机_散热筋17",
+          "电机_散热筋18",
+          "电机_接线盒",
+          "支脚_电机底脚",
+          "支脚_电机底脚"
+        ]
+      },
+      "catalog_specs": [
+        {
+          "id": "P41B07A",
+          "spec": "立式泵，流量Q=30m3/h，扬程H=30m"
+        },
+        {
+          "id": "P41B07B",
+          "spec": "立式泵，流量Q=30m3/h，扬程H=30m"
+        }
+      ],
+      "pending": [
+        "台账为立式泵/立式管道泵，现有卧式比例外形不符合已知型式，应替换厂家立式模型",
+        "现有平面安装符号不能推导真实总高、电机外形或入坑深度",
+        "不凭流量扬程推造设备尺寸；原位置/基础暂留，外形标记待厂家图"
+      ],
+      "geometry_changed": false,
+      "installation_changed": false
+    },
+    {
+      "class": "P41B08",
+      "scope": "原资料指纹、现有网格、目录规格、原复核问题复查；不是完整厂家结构验收",
+      "status": "资料不足，保留现状及待核项",
+      "sources": [
+        {
+          "path": "equipment-library/schematic/drawings/水解设备模型示图_更新20261105.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "水解桥架工程/data/drawings/foundations/水解设备基础图.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/3.水解工段设备布置图+2026.5.21.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/2.水解水洗设备一览表 2026.5.21.xls",
+          "exists": true,
+          "hash_matches": true
+        }
+      ],
+      "geometry": {
+        "source": "水解桥架工程/models/models/设备基础_20261106/clean-models/P41B08/model_data.js",
+        "sha256": "3735bb43cc3909d40ee54fcbd7ec91951935866047a29748ee3d39213bea3677",
+        "parts": 31,
+        "bounds_mm": [
+          2025.0,
+          509.6,
+          598.0
+        ],
+        "mesh_errors": [],
+        "components": [
+          "泵体_圆弧壳与轴向进液口",
+          "紧固件_进液口螺栓1",
+          "紧固件_进液口螺栓2",
+          "紧固件_进液口螺栓3",
+          "紧固件_进液口螺栓4",
+          "接口_偏置竖向出液管",
+          "接口_朝上出液法兰",
+          "连接座_泵壳连接环",
+          "连接座_短连接段",
+          "电机_连接法兰",
+          "电机_带筋机壳",
+          "电机_圆弧尾罩",
+          "电机_散热筋01",
+          "电机_散热筋02",
+          "电机_散热筋03",
+          "电机_散热筋04",
+          "电机_散热筋05",
+          "电机_散热筋06",
+          "电机_散热筋07",
+          "电机_散热筋08",
+          "电机_散热筋09",
+          "电机_散热筋10",
+          "电机_散热筋11",
+          "电机_散热筋12",
+          "电机_散热筋13",
+          "电机_散热筋14",
+          "电机_散热筋15",
+          "电机_散热筋16",
+          "电机_散热筋17",
+          "电机_散热筋18",
+          "电机_接线盒"
+        ]
+      },
+      "catalog_specs": [
+        {
+          "id": "P41B08",
+          "spec": "流量Q=120m3/h,扬程H=20m"
+        }
+      ],
+      "pending": [
+        "现外廓采用布置俯视，竖向高度/电机细节为比例值，不是厂家制造模型",
+        "流量扬程不能代替轴高、底脚和进口/出口尺寸",
+        "单台旋转/镜像与原安装点保持；缺设备图时不挪动基础或复制邻机支座"
+      ],
+      "geometry_changed": false,
+      "installation_changed": false
+    },
+    {
+      "class": "P41B09",
+      "scope": "原资料指纹、现有网格、目录规格、原复核问题复查；不是完整厂家结构验收",
+      "status": "已知型式不符，未整改通过",
+      "sources": [
+        {
+          "path": "equipment-library/schematic/drawings/水解设备模型示图_更新20261105.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "水解桥架工程/data/drawings/foundations/水解设备基础图.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/3.水解工段设备布置图+2026.5.21.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/2.水解水洗设备一览表 2026.5.21.xls",
+          "exists": true,
+          "hash_matches": true
+        }
+      ],
+      "geometry": {
+        "source": "equipment-library/schematic/models/P41B09/model_data.js",
+        "sha256": "3ed1bf78cc36dc8dbfc16e61d344eaa85bdc07eb039d0afb44d29bc369ab7f74",
+        "parts": 33,
+        "bounds_mm": [
+          459.81,
+          300.0,
+          360.0
+        ],
+        "mesh_errors": [],
+        "components": [
+          "泵体_圆弧壳与轴向进液口",
+          "紧固件_进液口螺栓1",
+          "紧固件_进液口螺栓2",
+          "紧固件_进液口螺栓3",
+          "紧固件_进液口螺栓4",
+          "接口_偏置竖向出液管",
+          "接口_朝上出液法兰",
+          "连接座_泵壳连接环",
+          "连接座_短连接段",
+          "电机_连接法兰",
+          "电机_带筋机壳",
+          "电机_圆弧尾罩",
+          "电机_散热筋01",
+          "电机_散热筋02",
+          "电机_散热筋03",
+          "电机_散热筋04",
+          "电机_散热筋05",
+          "电机_散热筋06",
+          "电机_散热筋07",
+          "电机_散热筋08",
+          "电机_散热筋09",
+          "电机_散热筋10",
+          "电机_散热筋11",
+          "电机_散热筋12",
+          "电机_散热筋13",
+          "电机_散热筋14",
+          "电机_散热筋15",
+          "电机_散热筋16",
+          "电机_散热筋17",
+          "电机_散热筋18",
+          "电机_接线盒",
+          "支脚_电机底脚",
+          "支脚_电机底脚"
+        ]
+      },
+      "catalog_specs": [
+        {
+          "id": "P41B09A",
+          "spec": "Q=4m3/h，H=131m，立式管道泵"
+        },
+        {
+          "id": "P41B09B",
+          "spec": "Q=4m3/h，H=131m，立式管道泵"
+        }
+      ],
+      "pending": [
+        "台账为立式泵/立式管道泵，现有卧式比例外形不符合已知型式，应替换厂家立式模型",
+        "现有平面安装符号不能推导真实总高、电机外形或入坑深度",
+        "不凭流量扬程推造设备尺寸；原位置/基础暂留，外形标记待厂家图"
+      ],
+      "geometry_changed": false,
+      "installation_changed": false
+    },
+    {
+      "class": "P41B10",
+      "scope": "原资料指纹、现有网格、目录规格、原复核问题复查；不是完整厂家结构验收",
+      "status": "资料不足，保留现状及待核项",
+      "sources": [
+        {
+          "path": "equipment-library/schematic/drawings/水解设备模型示图_更新20261105.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "水解桥架工程/data/drawings/foundations/水解设备基础图.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/3.水解工段设备布置图+2026.5.21.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/2.水解水洗设备一览表 2026.5.21.xls",
+          "exists": true,
+          "hash_matches": true
+        }
+      ],
+      "geometry": {
+        "source": "equipment-library/schematic/models/P41B10/model_data.js",
+        "sha256": "a1d264c4b6d85a6296bea0370542c65ac6028ee6ba36083d38b93736562ea3d4",
+        "parts": 90,
+        "bounds_mm": [
+          3000.0,
+          2040.0,
+          2543.0
+        ],
+        "mesh_errors": [],
+        "components": [
+          "支撑_整机底座",
+          "传动底座_主座",
+          "传动底座_安装板",
+          "传动底座_电机抬高座",
+          "本体_蜗壳围板",
+          "本体_进风侧蜗壳板",
+          "本体_传动侧蜗壳板",
+          "接口_上出风圆法兰及过渡管",
+          "紧固件_出风法兰螺栓01",
+          "紧固件_出风法兰螺栓02",
+          "紧固件_出风法兰螺栓03",
+          "紧固件_出风法兰螺栓04",
+          "紧固件_出风法兰螺栓05",
+          "紧固件_出风法兰螺栓06",
+          "紧固件_出风法兰螺栓07",
+          "紧固件_出风法兰螺栓08",
+          "紧固件_出风法兰螺栓09",
+          "紧固件_出风法兰螺栓10",
+          "紧固件_出风法兰螺栓11",
+          "紧固件_出风法兰螺栓12",
+          "蜗壳支架_支脚",
+          "蜗壳支架_脚底板",
+          "蜗壳支架_支脚",
+          "蜗壳支架_脚底板",
+          "接口_中空喇叭口及进风法兰",
+          "紧固件_进风法兰螺栓01",
+          "紧固件_进风法兰螺栓02",
+          "紧固件_进风法兰螺栓03",
+          "紧固件_进风法兰螺栓04",
+          "紧固件_进风法兰螺栓05",
+          "紧固件_进风法兰螺栓06",
+          "紧固件_进风法兰螺栓07",
+          "紧固件_进风法兰螺栓08",
+          "紧固件_进风法兰螺栓09",
+          "紧固件_进风法兰螺栓10",
+          "紧固件_进风法兰螺栓11",
+          "紧固件_进风法兰螺栓12",
+          "紧固件_进风法兰螺栓13",
+          "紧固件_进风法兰螺栓14",
+          "紧固件_进风法兰螺栓15",
+          "紧固件_进风法兰螺栓16",
+          "内部示意_叶轮背盘",
+          "内部示意_叶轮轴毂",
+          "内部示意_叶片01",
+          "内部示意_叶片02",
+          "内部示意_叶片03",
+          "内部示意_叶片04",
+          "内部示意_叶片05",
+          "内部示意_叶片06",
+          "内部示意_叶片07",
+          "内部示意_叶片08",
+          "内部示意_叶片09",
+          "内部示意_叶片10",
+          "驱动_传动轴",
+          "驱动_轴承座壳体",
+          "驱动_轴承座端环",
+          "驱动_轴承座端环",
+          "传动底座_轴承座底脚",
+          "驱动_联轴器",
+          "护罩_联轴器拱形罩",
+          "驱动_电机外壳",
+          "驱动_电机外壳",
+          "驱动_电机外壳",
+          "驱动_电机外壳",
+          "驱动_电机散热筋01",
+          "驱动_电机散热筋02",
+          "驱动_电机散热筋03",
+          "驱动_电机散热筋04",
+          "驱动_电机散热筋05",
+          "驱动_电机散热筋06",
+          "驱动_电机散热筋07",
+          "驱动_电机散热筋08",
+          "驱动_电机散热筋09",
+          "驱动_电机散热筋10",
+          "驱动_电机散热筋11",
+          "驱动_电机散热筋12",
+          "驱动_电机散热筋13",
+          "驱动_电机散热筋14",
+          "驱动_电机散热筋15",
+          "驱动_电机散热筋16",
+          "驱动_电机散热筋17",
+          "驱动_电机散热筋18",
+          "驱动_电机散热筋19",
+          "驱动_电机散热筋20",
+          "驱动_电机散热筋21",
+          "驱动_电机散热筋22",
+          "驱动_电机散热筋23",
+          "驱动_电机散热筋24",
+          "传动底座_电机底脚",
+          "驱动_电机接线盒"
+        ]
+      },
+      "catalog_specs": [
+        {
+          "id": "P41B10",
+          "spec": "Q=40000m3/h，△P=3000Pa"
+        }
+      ],
+      "pending": [
+        "Q40000/ΔP3000是工况，不能据此确定厂家外廓",
+        "蜗壳和电机底座按原图示意；本体支脚不能当作土建基础删除",
+        "厂家安装尺寸、锚固孔/底座与基础标高待核"
+      ],
+      "geometry_changed": false,
+      "installation_changed": false
+    },
+    {
+      "class": "P41B11",
+      "scope": "原资料指纹、现有网格、目录规格、原复核问题复查；不是完整厂家结构验收",
+      "status": "资料不足，保留现状及待核项",
+      "sources": [
+        {
+          "path": "equipment-library/schematic/drawings/水解设备模型示图_更新20261105.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "水解桥架工程/data/drawings/foundations/水解设备基础图.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/3.水解工段设备布置图+2026.5.21.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/2.水解水洗设备一览表 2026.5.21.xls",
+          "exists": true,
+          "hash_matches": true
+        }
+      ],
+      "geometry": {
+        "source": "equipment-library/schematic/models/P41B11/model_data.js",
+        "sha256": "6081d29416800b3820d654558681e432bf4fa3f714a77ac7fdd85543513312f2",
+        "parts": 33,
+        "bounds_mm": [
+          740.0,
+          260.0,
+          312.0
+        ],
+        "mesh_errors": [],
+        "components": [
+          "泵体_圆弧壳与轴向进液口",
+          "紧固件_进液口螺栓1",
+          "紧固件_进液口螺栓2",
+          "紧固件_进液口螺栓3",
+          "紧固件_进液口螺栓4",
+          "接口_偏置竖向出液管",
+          "接口_朝上出液法兰",
+          "连接座_泵壳连接环",
+          "连接座_短连接段",
+          "电机_连接法兰",
+          "电机_带筋机壳",
+          "电机_圆弧尾罩",
+          "电机_散热筋01",
+          "电机_散热筋02",
+          "电机_散热筋03",
+          "电机_散热筋04",
+          "电机_散热筋05",
+          "电机_散热筋06",
+          "电机_散热筋07",
+          "电机_散热筋08",
+          "电机_散热筋09",
+          "电机_散热筋10",
+          "电机_散热筋11",
+          "电机_散热筋12",
+          "电机_散热筋13",
+          "电机_散热筋14",
+          "电机_散热筋15",
+          "电机_散热筋16",
+          "电机_散热筋17",
+          "电机_散热筋18",
+          "电机_接线盒",
+          "支脚_电机底脚",
+          "支脚_电机底脚"
+        ]
+      },
+      "catalog_specs": [
+        {
+          "id": "P41B11",
+          "spec": "金属泵，Q=5m3/h，H=15m"
+        }
+      ],
+      "pending": [
+        "现外廓采用布置俯视，竖向高度/电机细节为比例值，不是厂家制造模型",
+        "流量扬程不能代替轴高、底脚和进口/出口尺寸",
+        "单台旋转/镜像与原安装点保持；缺设备图时不挪动基础或复制邻机支座",
+        "原图P41B11独立俯视不足，不能把共用泵图当作已确认本机外形"
+      ],
+      "geometry_changed": false,
+      "installation_changed": false
+    },
+    {
+      "class": "V41B01",
+      "scope": "原资料指纹、现有网格、目录规格、原复核问题复查；不是完整厂家结构验收",
+      "status": "资料不足，保留现状及待核项",
+      "sources": [
+        {
+          "path": "equipment-library/schematic/drawings/水解设备模型示图_更新20261105.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "水解桥架工程/data/drawings/foundations/水解设备基础图.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/3.水解工段设备布置图+2026.5.21.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/2.水解水洗设备一览表 2026.5.21.xls",
+          "exists": true,
+          "hash_matches": true
+        }
+      ],
+      "geometry": {
+        "source": "equipment-library/schematic/models/V41B01/model_data.js",
+        "sha256": "03d55dc4992933b4dd1d2d9df3ed48bb90c262aab94a11ec390bf3de157e64f7",
+        "parts": 16,
+        "bounds_mm": [
+          1550.7,
+          369.0,
+          1588.8777777777777
+        ],
+        "mesh_errors": [],
+        "components": [
+          "葫芦_卷筒外壳",
+          "葫芦_电机端罩",
+          "葫芦_减速端盖",
+          "葫芦_外壳环箍",
+          "葫芦_外壳环箍",
+          "小车_悬挂座",
+          "小车_侧板连接座",
+          "小车_行走轮",
+          "小车_行走轮",
+          "小车_侧板连接座",
+          "小车_行走轮",
+          "小车_行走轮",
+          "小车_传动托座",
+          "小车_行走传动",
+          "吊具_示意钢丝绳",
+          "吊具_吊钩"
+        ]
+      },
+      "catalog_specs": [
+        {
+          "id": "V41B01A",
+          "spec": "起升重量1吨，起升高度6米"
+        },
+        {
+          "id": "V41B01C",
+          "spec": "起升重量1吨，起升高度6米"
+        },
+        {
+          "id": "V41B01B",
+          "spec": "起升重量1吨，起升高度6米"
+        }
+      ],
+      "pending": [
+        "共用侧视27CA不能确认所有1t/2t/5t型号外形",
+        "旧0.9/1/1.2外形比例仅显示；额定吨位不构成线性缩放或结构设计依据",
+        "起升高度是行程，不当作设备本体高度",
+        "吊点、轨道梁、运行方向和挂装标高缺依据，未定位设备继续不入总装"
+      ],
+      "geometry_changed": false,
+      "installation_changed": false
+    },
+    {
+      "class": "V41B02",
+      "scope": "原资料指纹、现有网格、目录规格、原复核问题复查；不是完整厂家结构验收",
+      "status": "资料不足，保留现状及待核项",
+      "sources": [
+        {
+          "path": "equipment-library/schematic/drawings/水解设备模型示图_更新20261105.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "水解桥架工程/data/drawings/foundations/水解设备基础图.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/3.水解工段设备布置图+2026.5.21.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/2.水解水洗设备一览表 2026.5.21.xls",
+          "exists": true,
+          "hash_matches": true
+        }
+      ],
+      "geometry": {
+        "source": "equipment-library/schematic/models/V41B02/model_data.js",
+        "sha256": "3b9f36a00d994bcf1c8dec50d46df00108090462d7b2afddbfeff7d4ee84c4e4",
+        "parts": 16,
+        "bounds_mm": [
+          1723.0,
+          410.0,
+          1765.4197530864199
+        ],
+        "mesh_errors": [],
+        "components": [
+          "葫芦_卷筒外壳",
+          "葫芦_电机端罩",
+          "葫芦_减速端盖",
+          "葫芦_外壳环箍",
+          "葫芦_外壳环箍",
+          "小车_悬挂座",
+          "小车_侧板连接座",
+          "小车_行走轮",
+          "小车_行走轮",
+          "小车_侧板连接座",
+          "小车_行走轮",
+          "小车_行走轮",
+          "小车_传动托座",
+          "小车_行走传动",
+          "吊具_示意钢丝绳",
+          "吊具_吊钩"
+        ]
+      },
+      "catalog_specs": [
+        {
+          "id": "V41B02A",
+          "spec": "起升重量2吨，起升高度12米"
+        },
+        {
+          "id": "V41B02B",
+          "spec": "起升重量2吨，起升高度12米"
+        },
+        {
+          "id": "V41B02C",
+          "spec": "起升重量2吨，起升高度12米"
+        }
+      ],
+      "pending": [
+        "共用侧视27CA不能确认所有1t/2t/5t型号外形",
+        "旧0.9/1/1.2外形比例仅显示；额定吨位不构成线性缩放或结构设计依据",
+        "起升高度是行程，不当作设备本体高度",
+        "吊点、轨道梁、运行方向和挂装标高缺依据，未定位设备继续不入总装"
+      ],
+      "geometry_changed": false,
+      "installation_changed": false
+    },
+    {
+      "class": "V41B03",
+      "scope": "原资料指纹、现有网格、目录规格、原复核问题复查；不是完整厂家结构验收",
+      "status": "资料不足，保留现状及待核项",
+      "sources": [
+        {
+          "path": "equipment-library/schematic/drawings/水解设备模型示图_更新20261105.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "水解桥架工程/data/drawings/foundations/水解设备基础图.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/3.水解工段设备布置图+2026.5.21.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/2.水解水洗设备一览表 2026.5.21.xls",
+          "exists": true,
+          "hash_matches": true
+        }
+      ],
+      "geometry": {
+        "source": "equipment-library/schematic/models/V41B03/model_data.js",
+        "sha256": "3b9f36a00d994bcf1c8dec50d46df00108090462d7b2afddbfeff7d4ee84c4e4",
+        "parts": 16,
+        "bounds_mm": [
+          1723.0,
+          410.0,
+          1765.4197530864199
+        ],
+        "mesh_errors": [],
+        "components": [
+          "葫芦_卷筒外壳",
+          "葫芦_电机端罩",
+          "葫芦_减速端盖",
+          "葫芦_外壳环箍",
+          "葫芦_外壳环箍",
+          "小车_悬挂座",
+          "小车_侧板连接座",
+          "小车_行走轮",
+          "小车_行走轮",
+          "小车_侧板连接座",
+          "小车_行走轮",
+          "小车_行走轮",
+          "小车_传动托座",
+          "小车_行走传动",
+          "吊具_示意钢丝绳",
+          "吊具_吊钩"
+        ]
+      },
+      "catalog_specs": [
+        {
+          "id": "V41B03A",
+          "spec": "起升重量2吨，起升高度24米"
+        },
+        {
+          "id": "V41B03B",
+          "spec": "起升重量2吨，起升高度24米"
+        }
+      ],
+      "pending": [
+        "共用侧视27CA不能确认所有1t/2t/5t型号外形",
+        "旧0.9/1/1.2外形比例仅显示；额定吨位不构成线性缩放或结构设计依据",
+        "起升高度是行程，不当作设备本体高度",
+        "吊点、轨道梁、运行方向和挂装标高缺依据，未定位设备继续不入总装"
+      ],
+      "geometry_changed": false,
+      "installation_changed": false
+    },
+    {
+      "class": "V41B04",
+      "scope": "原资料指纹、现有网格、目录规格、原复核问题复查；不是完整厂家结构验收",
+      "status": "资料不足，保留现状及待核项",
+      "sources": [
+        {
+          "path": "equipment-library/schematic/drawings/水解设备模型示图_更新20261105.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "水解桥架工程/data/drawings/foundations/水解设备基础图.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/3.水解工段设备布置图+2026.5.21.dxf",
+          "exists": true,
+          "hash_matches": true
+        },
+        {
+          "path": "equipment-library/schematic/drawings/2.水解水洗设备一览表 2026.5.21.xls",
+          "exists": true,
+          "hash_matches": true
+        }
+      ],
+      "geometry": {
+        "source": "equipment-library/schematic/models/V41B04/model_data.js",
+        "sha256": "fb2514de94851e2cab7dab68a37c6b7ea64d94566bc544415f7e4710dfdb4109",
+        "parts": 16,
+        "bounds_mm": [
+          2067.6,
+          492.0,
+          2118.5037037037036
+        ],
+        "mesh_errors": [],
+        "components": [
+          "葫芦_卷筒外壳",
+          "葫芦_电机端罩",
+          "葫芦_减速端盖",
+          "葫芦_外壳环箍",
+          "葫芦_外壳环箍",
+          "小车_悬挂座",
+          "小车_侧板连接座",
+          "小车_行走轮",
+          "小车_行走轮",
+          "小车_侧板连接座",
+          "小车_行走轮",
+          "小车_行走轮",
+          "小车_传动托座",
+          "小车_行走传动",
+          "吊具_示意钢丝绳",
+          "吊具_吊钩"
+        ]
+      },
+      "catalog_specs": [
+        {
+          "id": "V41B04A",
+          "spec": "起升重量5吨，起升高度24米"
+        },
+        {
+          "id": "V41B04B",
+          "spec": "起升重量5吨，起升高度24米"
+        },
+        {
+          "id": "V41B04C",
+          "spec": "起升重量5吨，起升高度24米"
+        }
+      ],
+      "pending": [
+        "共用侧视27CA不能确认所有1t/2t/5t型号外形",
+        "旧0.9/1/1.2外形比例仅显示；额定吨位不构成线性缩放或结构设计依据",
+        "起升高度是行程，不当作设备本体高度",
+        "吊点、轨道梁、运行方向和挂装标高缺依据，未定位设备继续不入总装"
+      ],
+      "geometry_changed": false,
+      "installation_changed": false
+    }
+  ],
+  "limitations": "未把缺厂家图、原图冲突或示意外形认定为符合；网格检查不替代结构与安装验收",
+  "specialist_checks": {
+    "L41B02": "未通过：C41B04的GLB/OBJ/model_data.js/预览图与历史保护基准不同；未覆盖基准，专项检查中断",
+    "F41B04": "未通过：C41B04的GLB/OBJ/model_data.js/预览图与历史保护基准不同；未覆盖基准，专项检查中断",
+    "L41B03": "未通过：C41B04的GLB/OBJ/model_data.js/预览图与历史保护基准不同；未覆盖基准，专项检查中断"
+  },
+  "visual_review": "已查看21类当前网格的静态联系表；未完成逐构件厂家图验收"
+}

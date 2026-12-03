@@ -1,0 +1,17 @@
+{
+  "source": "C:/Users/admin/Desktop/123.html",
+  "mapping": "圆柱盘芯+圆环圆角+等径直管，共用材质；先试装",
+  "source_ratios": {
+    "disk_radius": 0.9,
+    "disk_thickness": 0.35,
+    "pipe_radius": 0.175,
+    "offset": 0.725
+  },
+  "adapted_mm": {
+    "disk_outer_radius": 96,
+    "disk_thickness": 57.5,
+    "pipe_outer_diameter": 57.5,
+    "pipe_offset": 67.25
+  },
+  "status": "样模待视觉核对，正式设备库未替换"
+}

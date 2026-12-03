@@ -1,0 +1,48 @@
+{
+  "name": "一洗压滤供料泵基础",
+  "dimensions_mm": [
+    1405,
+    1040,
+    1040
+  ],
+  "top_above_ground_mm": 440,
+  "bottom_below_ground_mm": 600,
+  "hole_xy_mm": [
+    [
+      -452.5,
+      -280
+    ],
+    [
+      -452.5,
+      280
+    ],
+    [
+      352.5,
+      -280
+    ],
+    [
+      352.5,
+      280
+    ]
+  ],
+  "holes_mm": [
+    120,
+    120,
+    500
+  ],
+  "grout_mm": null,
+  "source_drawing": "equipment-library/equipment-drawings/甘肃水解料中转泵、一洗压滤供料泵基础20260602.dxf",
+  "source_sha256": "a7b40c442f01f1957da06870e9ea9f1b9907c995b1783840473dee4b55a04cfe",
+  "handles": [
+    "606",
+    "5FC",
+    "620",
+    "63F",
+    "636",
+    "63C"
+  ],
+  "drawing_to_mm_scale": 0.5,
+  "dimension_policy": "采用标注/标高；非直接按图面1:1",
+  "note": "本体沿用示意；新增基础按图；本体居中暂装，底脚/预留孔配合待核",
+  "unresolved": "本体示意，不确认孔位与底脚配合；P41B02二次浇筑面层厚度未单列，不补造"
+}
